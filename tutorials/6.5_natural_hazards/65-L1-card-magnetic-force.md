@@ -15,8 +15,6 @@ This sample program uses the compass, the micro:bit's built-in magnetic sensor. 
 
 This program shows the strength on the display, rounded to a whole number so it scrolls quickly. It sends the exact value to the computer for graphing, as "mforce (uT)".
 
-#### ~ tutorialhint
-
 ```blocks
 basic.forever(function () {
     basic.showNumber(Math.round(input.magneticForce(Dimension.Strength)))

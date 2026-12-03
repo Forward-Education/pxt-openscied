@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` sets ``station_name`` to "R" and shows it. **A+B** clears the screen and shows the station name again.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_name = ""
 station_name = "R"
@@ -27,8 +25,6 @@ input.onButtonPressed(Button.AB, function () {
 ## Buttons A and B
 
 **A** and **B** both clear the screen. On the station card, students press one of them after turning the stick clockwise and before turning it counterclockwise.
-
-#### ~ tutorialhint
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -45,8 +41,6 @@ The dial position counts clicks. Each click is 18 degrees (20 clicks for a full 
 
 * When the dial turns **clockwise**, the micro:bit plots a bar graph of the dial position (without its sign) x 18. A full bar is 360.
 * When the dial turns **counterclockwise**, the micro:bit shows a number: the dial position x 18, the angle from the start. It counts down as the stick turns back toward the start (for example 72, 54, 36, 18, 0 after five clicks clockwise) and goes below 0 past it (-18, -36). OpenSciEd's program showed the position x 18 minus 360 without its sign, which counted up whichever way the stick was; we changed that one block.
-
-#### ~ tutorialhint
 
 ```blocks
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Clockwise, function () {

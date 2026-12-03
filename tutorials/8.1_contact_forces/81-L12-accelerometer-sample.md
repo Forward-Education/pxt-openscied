@@ -13,8 +13,6 @@ One change from OpenSciEd's program: a collision jolt lasts a split second, and 
 * ``status`` starts as "home".
 * **A** = setup, **B** = test, **A+B** = home. Each button also clears ``inputacceleration``, so press A or B just before each launch.
 
-#### ~ tutorialhint
-
 ```blocks
 let inputacceleration = 0
 let status = ""
@@ -37,8 +35,6 @@ input.onButtonPressed(Button.AB, function () {
 
 This loop does nothing but read the accelerometer's **strength** (total acceleration in mg, so direction does not matter) and keep the biggest value in ``inputacceleration``. Resting on the table, the reading is about 1000 mg (gravity); a collision makes it jump for a split second.
 
-#### ~ tutorialhint
-
 ```blocks
 let reading = 0
 let inputacceleration = 0
@@ -56,8 +52,6 @@ basic.forever(function () {
 * **Setup** shows ``inputacceleration``: the biggest reading since A was pressed. Groups record it for their 5 N launches (Part 1).
 * **Test**: over 1400 mg shows a sad face (large collision) for 2 seconds, then clears the reading; otherwise a happy face. Groups change 1400 to the boundary they found.
 * **Home** shows a house.
-
-#### ~ tutorialhint
 
 ```blocks
 let reading = 0

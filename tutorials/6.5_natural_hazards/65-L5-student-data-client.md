@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` sets the radio group to 1, the same as the hub and the buoys, and shows a **+**. ``Reset`` clears the stored readings and the "finished" flags. ``status`` starts as "-", so nothing is written until the hub sends A or B. (``statusAB`` is not used.)
 
-#### ~ tutorialhint
-
 ```blocks
 let sensor1value = 0
 let sensor0value = 0
@@ -42,8 +40,6 @@ status = "-"
 Each time, it calls ``Reset``.
 
 Storing the letter in ``status`` is one of two changes from OpenSciEd's program. Without it, ``status`` stayed "-" and the micro:bit never wrote any data, so the groups had no graph to read or export.
-
-#### ~ tutorialhint
 
 ```blocks
 let sensor1value = 0
@@ -82,8 +78,6 @@ function Reset () {
 * With ``status`` "B", both readings are written together. The group sees one graph with two lines when they select ``|Show data Device|``, and the exported file has the columns ``data.0`` (sensor 0) and ``data.1`` (sensor 1).
 * With ``status`` "A", each reading is written on its own graph, with the label "Sensor 0" or "Sensor 1".
 
-#### ~ tutorialhint
-
 ```blocks
 let sensor1value = 0
 let sensor0value = 0
@@ -109,8 +103,6 @@ radio.onReceivedValue(function (name, value) {
 When both buoys say they have finished, the micro:bit shows a check mark and beeps: 0 sets ``_1stsensorcomplete`` and 1 sets ``_2ndsensorcomplete``. The Water Depth Investigation handout tells groups to wait for this, then watch their graph for two wave crests and pause it.
 
 This is the other change from OpenSciEd's program. It listened for 1 and 2, but the buoys are numbered 0 and 1, so the check mark never appeared.
-
-#### ~ tutorialhint
 
 ```blocks
 let _2ndsensorcomplete = false

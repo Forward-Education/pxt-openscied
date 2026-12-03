@@ -15,8 +15,6 @@ The next steps explain each part of the program. The last steps download it to t
 * ``station_number`` is set to 2 and shown on the screen, so students can see which station they are at.
 * ``outputchoice`` starts as "station". It remembers which button was pressed last.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 2
 basic.showNumber(station_number)
@@ -29,8 +27,6 @@ basic.showNumber(station_number)
 * **A+B** sets ``outputchoice`` back to "station", deletes the saved data and shows the station number again.
 
 Pressing A or B does not delete the saved data. Only A+B does.
-
-#### ~ tutorialhint
 
 ```blocks
 let station_number = 2
@@ -54,8 +50,6 @@ input.onButtonPressed(Button.AB, function () {
 
 The BME280 sensor measures relative humidity. ``calcAbsHumidity`` uses the temperature and the relative humidity to work out the **absolute humidity**, in grams of water per cubic metre of air (g/m³), rounded to two decimal places. The unit's investigations use absolute humidity.
 
-#### ~ tutorialhint
-
 ```blocks
 function calcAbsHumidity () {
     let tempC = opensciedModules.bmeTemperature.temperature()
@@ -69,8 +63,6 @@ function calcAbsHumidity () {
 
 * If ``outputchoice`` is "A", it plots a bar graph. A full screen is 35 g/m³.
 * If ``outputchoice`` is "B", it sets the volume and plays a tone. Both get higher as the humidity rises.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "station"
@@ -94,8 +86,6 @@ function calcAbsHumidity () {
 ## Sending and saving the data
 
 ``||loops:every 1000 ms||`` runs once a second, on its own timer. While ``outputchoice`` is "A" or "B", it reads the sensor into ``inputcurrent``, writes it to the computer and saves it to the micro:bit's data log, in the file MY_DATA. If the micro:bit is plugged into a computer, you can graph the readings with ``|Show data Device|``.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "station"

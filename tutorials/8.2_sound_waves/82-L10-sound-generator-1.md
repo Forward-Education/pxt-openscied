@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` turns on the built-in speaker and shows a heart.
 
-#### ~ tutorialhint
-
 ```blocks
 music.setBuiltInSpeakerEnabled(true)
 basic.showIcon(IconNames.Heart)
@@ -22,8 +20,6 @@ basic.showIcon(IconNames.Heart)
 ## Button A: volume
 
 **A** plays 262 Hz three times. The volume starts at 250 and halves each time. The maximum volume is 255.
-
-#### ~ tutorialhint
 
 ```blocks
 let v = 0
@@ -49,8 +45,6 @@ input.onButtonPressed(Button.A, function () {
 
 **B** plays four notes at volume 150. The pitch starts at 200 Hz and doubles each time, up to 1600 Hz.
 
-#### ~ tutorialhint
-
 ```blocks
 let f = 0
 input.onButtonPressed(Button.B, function () {
@@ -71,8 +65,6 @@ input.onButtonPressed(Button.B, function () {
 ## Logo: random pitches
 
 The **logo** shows "?" and plays 5 short random pitches between 40 and 1000 Hz.
-
-#### ~ tutorialhint
 
 ```blocks
 let f = 0

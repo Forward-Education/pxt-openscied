@@ -12,8 +12,6 @@ It is OpenSciEd's program on the current OpenSciEd extension (v1.0.2), with one 
 
 * ``status`` starts as "home". **A** = setup, **B** = test, **A+B** = home.
 
-#### ~ tutorialhint
-
 ```blocks
 let status = ""
 status = "home"
@@ -36,8 +34,6 @@ The loop reads ``dial4 position`` into a variable over and over.
 * **Test** compares how far the dial turned (in clicks, either way) with a boundary: past 3 clicks shows a sad face (large collision), otherwise a happy face. Groups change 3 to the boundary they found. A+B = home (house).
 
 Turn the coffee stirrer back to its starting point before each launch. The dial position counts clicks (+1 clockwise, -1 counterclockwise) and does not reset by itself.
-
-#### ~ tutorialhint
 
 ```blocks
 let inputposition = 0

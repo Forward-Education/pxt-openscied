@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` turns on the speaker, sets ``station_name`` to "S", sets ``output`` to "station" and shows the station name.
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -29,8 +27,6 @@ basic.showString(station_name)
 * **B** sets ``output`` to "B" and clears the screen.
 * The **logo** plays Middle C (262 Hz) at volume 255, the maximum. It does not change ``output``.
 * **A+B** sets ``output`` to "station", shows the station name and turns the volume to 0.
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""
@@ -60,8 +56,6 @@ input.onButtonPressed(Button.AB, function () {
 
 * If it is "A", it plots a bar graph of the slider position (a full bar is 98).
 * If it is "B", it maps the slider position (0 to 100) onto a volume from 0 to 255, plays Middle C at that volume and clears the screen.
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""

@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` starts the LCD Screen, shows "Hello" and "World" for 5 seconds, then clears the LCD.
 
-#### ~ tutorialhint
-
 ```blocks
 opensciedModules.initializeLcd()
 opensciedModules.lcd1.printLineString("Hello", 1)
@@ -28,8 +26,6 @@ opensciedModules.lcd1.clearScreen()
 
 In the OpenSciEd extension, the weight block gives kilograms, so the program multiplies by 1000 to get grams.
 
-#### ~ tutorialhint
-
 ```blocks
 input.onButtonPressed(Button.A, function () {
     opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
@@ -40,8 +36,6 @@ input.onButtonPressed(Button.A, function () {
 ## Button B: force
 
 **B** works out the force in newtons and shows it on the LCD with the word "Force". Force (N) = mass (kg) x 9.81, so the program multiplies the grams by 0.00981. The force is rounded to 2 decimals so it fits on the LCD.
-
-#### ~ tutorialhint
 
 ```blocks
 let Force = 0
@@ -56,8 +50,6 @@ input.onButtonPressed(Button.B, function () {
 
 * **A+B** zeros the scale (tare) and shows the mass with the word "Tare".
 * Pressing and holding the **logo** calibrates the scale with the 1 kg (1000 g) mass on it, and shows the mass with the word "Calibration". A quick tap of the logo does nothing.
-
-#### ~ tutorialhint
 
 ```blocks
 input.onButtonPressed(Button.AB, function () {

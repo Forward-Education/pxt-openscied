@@ -12,8 +12,6 @@ This is the code for the digital load cell from Lesson 10.
 
 * What is the first thing that happens when you turn on the digital load cell?
 
-#### ~ tutorialhint
-
 ```blocks
 opensciedModules.initializeLcd()
 opensciedModules.lcd1.printLineString("Hello", 1)
@@ -26,8 +24,6 @@ opensciedModules.lcd1.clearScreen()
 
 * Then what happens?
 * What kinds of stuff does it do when you push different buttons?
-
-#### ~ tutorialhint
 
 ```blocks
 let Force = 0
@@ -58,8 +54,6 @@ Look at the block under ``||input:on button B pressed||``.
 
 * What might "set Force to weight1 g x 1000 x 0.00981" mean?
 
-#### ~ tutorialhint
-
 ```blocks
 let Force = 0
 input.onButtonPressed(Button.B, function () {
@@ -75,8 +69,6 @@ Look at the blocks under ``||input:on logo long pressed||`` and ``||input:on but
 
 * What might calibration mean?
 * What might tare mean?
-
-#### ~ tutorialhint
 
 ```blocks
 input.onButtonPressed(Button.AB, function () {

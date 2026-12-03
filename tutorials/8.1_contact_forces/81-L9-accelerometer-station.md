@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` sets ``station_name`` to "A", sets ``output`` to "AB", shows the station name and turns the volume up to 255 for the free fall sound.
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -28,8 +26,6 @@ music.setVolume(255)
 * **A** sets ``output`` to "X".
 * **B** sets ``output`` to "Y".
 * **A+B** sets ``output`` back to "AB" and shows the station name again.
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""
@@ -50,8 +46,6 @@ input.onButtonPressed(Button.AB, function () {
 
 ``||basic:forever||`` checks ``output`` over and over. If it is "X", it plots a bar graph of the X acceleration; if it is "Y", the Y acceleration. A full bar is 1023 mg (about 1 g). After A+B, nothing is plotted.
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 basic.forever(function () {
@@ -66,8 +60,6 @@ basic.forever(function () {
 ## Dropping the box
 
 ``||input:on free fall||`` runs when the micro:bit is falling. It shows an X and plays a sad sound.
-
-#### ~ tutorialhint
 
 ```blocks
 input.onGesture(Gesture.FreeFall, function () {

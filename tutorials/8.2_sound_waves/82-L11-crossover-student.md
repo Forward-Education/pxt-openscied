@@ -37,8 +37,6 @@ Use the pseudocode chart developed by the class, your annotated dual-speaker sys
 
 The light-activated sound program from Lesson 3 uses conditionals and comparisons. Conditionals and comparisons blocks are under the ``||logic:Logic||`` menu option.
 
-#### ~ tutorialhint
-
 ```blocks
 music.setVolume(127)
 basic.forever(function () {
@@ -59,8 +57,6 @@ basic.forever(function () {
 ## Code example: functions
 
 Some parts of the tilt detector program from Lessons 7 and 8 use functions. Function blocks are under the **Advanced** menu option.
-
-#### ~ tutorialhint
 
 ```blocks
 let go = false

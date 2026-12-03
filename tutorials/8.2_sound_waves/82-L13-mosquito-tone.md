@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` shows a heart and sets the volume to 126. The maximum volume is 255.
 
-#### ~ tutorialhint
-
 ```blocks
 basic.showIcon(IconNames.Heart)
 music.setVolume(126)
@@ -22,8 +20,6 @@ music.setVolume(126)
 ## Button A: 19,000 Hz
 
 **A** shows an icon, turns on the built-in speaker, turns off the audio pin (so no sound goes to an external speaker on pin P0) and plays a 19,000 Hz tone for 4 beats.
-
-#### ~ tutorialhint
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -43,8 +39,6 @@ The other three do the same as button A, each with its own icon and tone:
 * **Logo**: a ghost, 10,000 Hz
 
 To try another frequency, change the number in a ``||music:play tone||`` block.
-
-#### ~ tutorialhint
 
 ```blocks
 input.onButtonPressed(Button.AB, function () {

@@ -17,8 +17,6 @@ To annotate the code, right-click a block, choose **Add Comment**, and type your
 
 The temperature, humidity and soil moisture sensor programs are in the hints below.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 1
 let outputchoice = "station"
@@ -55,8 +53,6 @@ basic.forever(function () {
     basic.pause(200)
 })
 ```
-
-#### ~ tutorialhint
 
 ```blocks
 let station_number = 2
@@ -99,8 +95,6 @@ basic.forever(function () {
     basic.pause(200)
 })
 ```
-
-#### ~ tutorialhint
 
 ```blocks
 let station_number = 3

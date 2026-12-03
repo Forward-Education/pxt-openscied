@@ -13,8 +13,6 @@ Press **A** to send on radio group 1, or **B** to send on radio group 2. The mic
 
 Only micro:bits on the same radio group receive what the sender sends.
 
-#### ~ tutorialhint
-
 ```blocks
 let outputchoice = ""
 input.onButtonPressed(Button.A, function () {
@@ -34,8 +32,6 @@ input.onButtonPressed(Button.B, function () {
 ## Measure and send
 
 Every 5 seconds, while A or B is on, ``||basic:forever||`` reads the temperature, shows it, writes it to the computer, saves it, and sends it with ``||radio:radio send value||`` under the name "temp".
-
-#### ~ tutorialhint
 
 ```blocks
 let inputcurrenttemp = 0

@@ -12,8 +12,6 @@ The receiver listens for the humidity readings from its station's two sensor mic
 
 Find the block at the top of ``||basic:on start||`` and set ``stationNumber`` to **3**, **4** or **5**, to match the sticky note for the micro:bit you are about to download to.
 
-#### ~ tutorialhint
-
 ```blocks
 let stationNumber = 3
 ```
@@ -24,8 +22,6 @@ let stationNumber = 3
 
 * It sets the radio group to the station number, so this receiver only hears the two sensor micro:bits from its own station.
 * It shows the station number on the display.
-
-#### ~ tutorialhint
 
 ```blocks
 let stationNumber = 3
@@ -38,8 +34,6 @@ basic.showNumber(stationNumber)
 Pressing **A** shows a **+** and starts the receiving.
 
 So a correctly set up receiver shows its station number first, and a + after **A** is pressed.
-
-#### ~ tutorialhint
 
 ```blocks
 let receiving = false
@@ -63,8 +57,6 @@ If receiving is on, it writes the value to the computer over the USB cable, as "
 
 Each value is written only when that sensor sends it, so the graphs show only real readings.
 
-#### ~ tutorialhint
-
 ```blocks
 let receiving = false
 radio.onReceivedValue(function (name, value) {
@@ -83,8 +75,6 @@ radio.onReceivedValue(function (name, value) {
 Pressing **B** stops the receiving and shows the station number again.
 
 If a station's micro:bits are not communicating, press **B** on each one and check that they all show the same station number. Press **A** to start receiving again.
-
-#### ~ tutorialhint
 
 ```blocks
 let stationNumber = 3

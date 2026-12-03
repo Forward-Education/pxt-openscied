@@ -17,8 +17,6 @@ Find the two blocks at the top of ``||basic:on start||``.
 
 Use the numbers on the sticky note for the micro:bit you are about to download to. For example, for "Station 4 Sensor 2", set ``stationNumber`` to 4 and ``sensorNumber`` to 2.
 
-#### ~ tutorialhint
-
 ```blocks
 let stationNumber = 3
 let sensorNumber = 1
@@ -31,8 +29,6 @@ let sensorNumber = 1
 * It sets the radio group to the station number. Micro:bits only hear each other when they are in the same radio group, so each station's sensors talk only to that station's receiver.
 * It shows the station number on the display.
 
-#### ~ tutorialhint
-
 ```blocks
 let stationNumber = 3
 radio.setGroup(stationNumber)
@@ -44,8 +40,6 @@ basic.showNumber(stationNumber)
 Pressing **A** shows the sensor number, 1 or 2, and then starts sending.
 
 So a correctly set up micro:bit shows its station number first, and its sensor number after **A** is pressed. For "Station 3 Sensor 1" that is 3, then 1.
-
-#### ~ tutorialhint
 
 ```blocks
 let sensorNumber = 1
@@ -62,8 +56,6 @@ input.onButtonPressed(Button.A, function () {
 ``||loops:every 1000 ms||`` runs once a second. If sending is on, it sends the humidity by radio, with the name "sensor 1" or "sensor 2" so the receiver can tell the two hoods apart.
 
 The ``readAbsoluteHumidity`` function reads the temperature and the relative humidity from the sensor, calculates the absolute humidity in grams of water per cubic meter of air, and rounds it to two decimal places. It is the same calculation used at Station B in Lesson 3.
-
-#### ~ tutorialhint
 
 ```blocks
 let sensorNumber = 1
@@ -85,8 +77,6 @@ loops.everyInterval(1000, function () {
 
 This runs separately from the sending. However long the number takes to scroll, a reading still goes out every second.
 
-#### ~ tutorialhint
-
 ```blocks
 let sending = false
 function readAbsoluteHumidity () {
@@ -105,8 +95,6 @@ basic.forever(function () {
 Pressing **B** stops the sending and shows the station number again.
 
 If a station's micro:bits are not communicating, press **B** on each one and check that they all show the same station number. If they do not, download again with the right numbers. Press **A** to start sending again.
-
-#### ~ tutorialhint
 
 ```blocks
 let stationNumber = 3

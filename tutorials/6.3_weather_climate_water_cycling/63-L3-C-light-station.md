@@ -16,8 +16,6 @@ The next steps explain each part of the program. The last step downloads it to t
 
 It shows the letters **Li**, for light on the display, so you can tell which station this micro:bit belongs to. Nothing is measured or saved yet. The program waits for button **A**.
 
-#### ~ tutorialhint
-
 ```blocks
 basic.showLeds(`
     # . . . #
@@ -34,8 +32,6 @@ The ``readLight`` function is the part that reads the sensor. The rest of the pr
 
 It reads the light level in lux and rounds it to one decimal place.
 
-#### ~ tutorialhint
-
 ```blocks
 function readLight () {
     return opensciedModules.round(opensciedModules.light1.illuminance(), 1)
@@ -51,8 +47,6 @@ Pressing **A** starts a new set of readings.
 * It turns logging on.
 
 Because the old log is cleared each time, every group starts with an empty log.
-
-#### ~ tutorialhint
 
 ```blocks
 let logging = false
@@ -72,8 +66,6 @@ input.onButtonPressed(Button.A, function () {
 
 This is why the data log shows about one reading per second, which is what the Teacher Edition tells students to expect when they look at the time between data points.
 
-#### ~ tutorialhint
-
 ```blocks
 let logging = false
 function readLight () {
@@ -92,8 +84,6 @@ loops.everyInterval(1000, function () {
 
 This runs separately from the saving. However long the number takes to scroll, a reading is still saved every second.
 
-#### ~ tutorialhint
-
 ```blocks
 let logging = false
 function readLight () {
@@ -109,8 +99,6 @@ basic.forever(function () {
 ## Buttons A+B
 
 Pressing **A** and **B** together stops the logging and shows a smiley face. The readings stay in the data log until someone presses **A** again.
-
-#### ~ tutorialhint
 
 ```blocks
 let logging = false

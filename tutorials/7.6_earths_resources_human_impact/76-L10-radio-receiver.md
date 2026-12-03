@@ -14,8 +14,6 @@ A receiver shows every number it receives by radio. It starts on radio group 1, 
 * On start sets the radio group to 1, shows a check, then shows **1**.
 * **A** switches to radio group 1 and shows **1**. **B** switches to group 2 and shows **2**, so students can see which group they are on.
 
-#### ~ tutorialhint
-
 ```blocks
 radio.setGroup(1)
 basic.showIcon(IconNames.Yes)
@@ -34,8 +32,6 @@ input.onButtonPressed(Button.B, function () {
 ## Receiving a value
 
 ``||radio:on radio received name value||`` runs each time a value arrives. It shows the value and writes it to the computer with its name.
-
-#### ~ tutorialhint
 
 ```blocks
 radio.onReceivedValue(function (name, value) {

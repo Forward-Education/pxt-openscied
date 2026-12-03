@@ -17,8 +17,6 @@ The next steps explain each part of the program. The last steps download it to t
 * ``ResetComplete`` clears the stored readings (``sensor0value`` and ``sensor1value``) and the "finished" flags (``_1stsensorcomplete`` and ``_2ndsensorcomplete``).
 * ``status`` starts as "-". (``statusAB`` is not used.)
 
-#### ~ tutorialhint
-
 ```blocks
 let sensor1value = 0
 let sensor0value = 0
@@ -44,8 +42,6 @@ Each button shows a letter on the hub, sends it by radio to the buoys and to the
 * **A**: the shore investigation. Each buoy's position is graphed on its own.
 * **B**: the water depth investigation. Both buoys go on one graph, and the exported file has the columns ``data.0`` (sensor 0) and ``data.1`` (sensor 1). The buoys stop on their own once the first wave crest has passed.
 * **A+B**: stop. The hub shows a cross and sends "X", and the buoys stop sending.
-
-#### ~ tutorialhint
 
 ```blocks
 let sensor1value = 0
@@ -87,8 +83,6 @@ function ResetComplete () {
 * With ``status`` "A", it is written to the computer with the label "Sensor 0" or "Sensor 1", which gives two separate graphs.
 * With ``status`` "B", both stored readings are written together, which gives one graph with two lines.
 
-#### ~ tutorialhint
-
 ```blocks
 let sensor1value = 0
 let sensor0value = 0
@@ -114,8 +108,6 @@ radio.onReceivedValue(function (name, value) {
 In B mode, each buoy sends its sensor number once it has finished. ``||radio:on radio received number||`` notes which buoys are done: 0 sets ``_1stsensorcomplete`` and 1 sets ``_2ndsensorcomplete``. When both are true, the hub shows a check mark.
 
 This is the one change from OpenSciEd's program. It listened for 1 and 2, but the buoys are numbered 0 and 1, so the check mark never appeared.
-
-#### ~ tutorialhint
 
 ```blocks
 let _2ndsensorcomplete = false

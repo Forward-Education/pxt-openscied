@@ -10,8 +10,6 @@ In Blocks, select a block's comment icon to see its comment.
 
 The two blocks at the top of each event choose the speaker. ``||music:set built-in speaker||`` turns the micro:bit's own speaker on or off; ``||pins:set audio pin enabled||`` sends the audio signal to the pins for the external speaker, or stops it. Both are needed. The comment is on the first of the two blocks.
 
-#### ~ tutorialhint
-
 ```blocks
 let v = 0
 input.onButtonPressed(Button.A, function () {
@@ -39,8 +37,6 @@ input.onButtonPressed(Button.A, function () {
 
 The crossover switch starts at the top of the green loop, just before ``||music:ring tone||``, so the speaker is chosen again for every note.
 
-#### ~ tutorialhint
-
 ```blocks
 let f = 0
 input.onButtonPressed(Button.B, function () {
@@ -65,8 +61,6 @@ input.onButtonPressed(Button.B, function () {
 ## Sample Logo crossover location (slide M)
 
 In the logo loop, the switch goes after ``||variables:set f||`` and just before ``||music:ring tone||``. At the top of the loop it would use the previous value of f.
-
-#### ~ tutorialhint
 
 ```blocks
 let f = 0

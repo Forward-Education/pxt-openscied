@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last step downloads it to t
 
 When the micro:bit turns on, it is in menu mode. ``||basic:forever||`` flashes two symbols in turn, **Li** for light and **°F** for temperature, to show that the system is ready and which two readings it can give.
 
-#### ~ tutorialhint
-
 ```blocks
 let display = "menu"
 function readLight () {
@@ -65,8 +63,6 @@ Pressing **A** switches to light mode. The display scrolls "Li:" and the light i
 
 The ``readLight`` function reads the sensor and rounds the reading to one decimal place.
 
-#### ~ tutorialhint
-
 ```blocks
 let display = "menu"
 function readLight () {
@@ -86,8 +82,6 @@ The ``readTemperatureF`` function reads the probe in degrees Celsius, converts t
 
 The one decimal place matters. In the Dual Sensor Procedure, students wait until two readings in a row are within 0.2 °F of each other before they record the temperature.
 
-#### ~ tutorialhint
-
 ```blocks
 let display = "menu"
 function readTemperatureF () {
@@ -102,8 +96,6 @@ input.onButtonPressed(Button.B, function () {
 ## Buttons A+B: back to the menu
 
 Pressing **A** and **B** together returns to the menu, and the two symbols flash again.
-
-#### ~ tutorialhint
 
 ```blocks
 let display = "menu"

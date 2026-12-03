@@ -17,8 +17,6 @@ To annotate the code, right-click a block, choose **Add Comment**, and type your
 
 This is the code on the other micro:bits, the receivers.
 
-#### ~ tutorialhint
-
 ```blocks
 input.onButtonPressed(Button.A, function () {
     radio.setGroup(1)
@@ -41,8 +39,6 @@ basic.showNumber(1)
 ## Temperature sensor code from Lesson 3
 
 This is the original temperature sensor code.
-
-#### ~ tutorialhint
 
 ```blocks
 let station_number = 1

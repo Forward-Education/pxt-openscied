@@ -14,8 +14,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 Both micro:bits must use the same radio channel. In Lesson 3, each group that chooses this program picks its own number between 2 and 255 and records it, so other groups cannot set off their micro:bits.
 
-#### ~ tutorialhint
-
 ```blocks
 let myradiochannel = 1
 radio.setGroup(myradiochannel)
@@ -27,8 +25,6 @@ music.setVolume(127)
 
 * **A** sends the letter "A" by radio to the other micro:bit.
 * **B** shows "B", plays the spring sound on this micro:bit and clears the screen.
-
-#### ~ tutorialhint
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
@@ -47,8 +43,6 @@ input.onButtonPressed(Button.B, function () {
 When a micro:bit receives a letter by radio, it shows the letter, plays the spring sound and clears the screen.
 
 The spring sound is in two places, button B and radio receiving. The comments in the code remind students to make the same change in both places if they change the sound.
-
-#### ~ tutorialhint
 
 ```blocks
 radio.onReceivedString(function (receivedString) {

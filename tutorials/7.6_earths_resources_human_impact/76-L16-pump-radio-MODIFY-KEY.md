@@ -14,8 +14,6 @@ In ``||basic:on start||``, change the 1 in ``station_number`` to the station's n
 
 Use the same number on both of the station's micro:bits, and a different number at every station.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 0
 let on = 0
@@ -36,8 +34,6 @@ Press **A** on the micro:bit with the soil moisture sensor. Each time it reads t
 * 20% or less (dry): sad face, sends **1** (``on``)
 
 **A+B** stops it and shows a check.
-
-#### ~ tutorialhint
 
 ```blocks
 let input2 = 0
@@ -81,8 +77,6 @@ basic.forever(function () {
 ``||radio:on radio received||`` runs when a value arrives. A 1 runs the pump for half a second. A 0 turns it off.
 
 Do not press A on the pump micro:bit. It only needs to listen.
-
-#### ~ tutorialhint
 
 ```blocks
 let on = 0

@@ -16,8 +16,6 @@ The next steps explain each part of the program. The last steps download it to t
 * **B** sets ``output`` to "B" and clears the screen.
 * **A+B** sets ``output`` back to "AB" and shows the station name again.
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -41,8 +39,6 @@ input.onButtonPressed(Button.AB, function () {
 ## Showing the tilt
 
 ``||basic:forever||`` reads the pitch: how far the box is tilted toward or away from you. If ``output`` is "A", it plots a bar graph of the pitch without its sign (a full bar is 180 degrees). If it is "B", it shows the pitch as a number.
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""

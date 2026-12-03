@@ -15,8 +15,6 @@ The next steps explain each part of the program. The last step downloads it and 
 * It stores the radio group number, 12, in a variable, then uses that variable to set the radio group. This must match the number on the sensor micro:bit.
 * It shows a **P** on the display.
 
-#### ~ tutorialhint
-
 ```blocks
 let radiogroupnumber = 0
 radiogroupnumber = 12
@@ -39,8 +37,6 @@ basic.showLeds(`
 
 It passes on whatever name and value it receives, so it works unchanged if the sensor micro:bit is set to send a different measurement.
 
-#### ~ tutorialhint
-
 ```blocks
 let received = false
 let latestvalue = 0
@@ -57,8 +53,6 @@ radio.onReceivedValue(function (name, value) {
 
 The sensor sends a reading every second, and scrolling a number like 1013 takes about 4 seconds. Scrolling in its own loop means the graph never waits for the display: it stays live, and the display always shows the newest reading. (OpenSciEd's program scrolled inside ``||radio:on radio received||``, so readings queued up behind the scrolling and the graph fell behind.)
 
-#### ~ tutorialhint
-
 ```blocks
 let received = false
 let latestvalue = 0
@@ -74,8 +68,6 @@ basic.forever(function () {
 Pressing **B** shows the radio group number.
 
 If the two micro:bits do not seem to be communicating, press **B** on each one and check that both show the same number.
-
-#### ~ tutorialhint
 
 ```blocks
 let radiogroupnumber = 0

@@ -15,8 +15,6 @@ This sample program uses the accelerometer, the micro:bit's built-in motion sens
 
 This program sends all four to the computer for graphing, and shows the strength as a bar on the display. A micro:bit lying still reads about 1000 mg, because of gravity.
 
-#### ~ tutorialhint
-
 ```blocks
 basic.forever(function () {
     serial.writeValue("x", input.acceleration(Dimension.X))

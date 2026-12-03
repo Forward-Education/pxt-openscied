@@ -17,8 +17,6 @@ The next steps explain each part of the program. The last steps download it to t
 * It sets ``status`` to "default", so no warnings are shown yet.
 * It shows a heart for one second, then clears the display.
 
-#### ~ tutorialhint
-
 ```blocks
 let status = ""
 let initialinput = 0
@@ -37,8 +35,6 @@ basic.clearScreen()
 * It stores the strength of the motion, in mg, in ``nextinput``. A micro:bit lying still reads about 1000 mg.
 * It sends that reading to the computer with the name "Input". This is the graph students see when they select ``|Show data Device|``.
 * If the reading is bigger than ``maxinput``, it keeps it, so ``maxinput`` holds the strongest shake so far.
-
-#### ~ tutorialhint
 
 ```blocks
 let nextinput = 0
@@ -60,8 +56,6 @@ basic.forever(function () {
 * It clears the display.
 * If ``status`` is "warn", it calls ``DisplayNewWarning`` to check the strongest shake in the last half second.
 * It sets ``maxinput`` back to the resting value, ready for the next half second.
-
-#### ~ tutorialhint
 
 ```blocks
 let maxinput = 0
@@ -87,8 +81,6 @@ function DisplayNewWarning () {
 
 This is the part students change on day 2, to show different warnings for low, medium and high magnitude earthquakes. If a pair gets stuck, the teacher-only tutorial `65-L3-accelerometer-warning-MODIFY-KEY` shows one possible solution.
 
-#### ~ tutorialhint
-
 ```blocks
 let maxinput = 0
 function DisplayNewWarning () {
@@ -104,8 +96,6 @@ function DisplayNewWarning () {
 * **A** turns warning mode off. The micro:bit shows **A** and stops showing warnings.
 
 Both buttons also reset ``maxinput`` to the resting value.
-
-#### ~ tutorialhint
 
 ```blocks
 let maxinput = 0

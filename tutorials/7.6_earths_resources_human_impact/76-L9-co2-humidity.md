@@ -15,8 +15,6 @@ The class reads this same code in Lesson 10.
 * On start shows a check. Nothing else appears until you press a button.
 * **A** sets ``outputchoice`` to "A" (carbon dioxide), **B** to "B" (humidity) and **A+B** back to "station".
 
-#### ~ tutorialhint
-
 ```blocks
 let outputchoice = ""
 outputchoice = "station"
@@ -41,8 +39,6 @@ input.onButtonPressed(Button.AB, function () {
 * The reading is written to the computer, so you can graph it with ``|Show data Device|``, and shown on the micro:bit.
 
 The eCO2 sensor does not measure carbon dioxide directly. It measures volatile organic compounds and uses them to estimate carbon dioxide.
-
-#### ~ tutorialhint
 
 ```blocks
 let OUTPUT = 0

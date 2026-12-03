@@ -15,8 +15,6 @@ The next steps explain each part of the program. The last steps download it to t
 * ``station_number`` is set to 1 and shown on the screen, so students can see which station they are at.
 * ``outputchoice`` starts as "station". It remembers which button was pressed last.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 1
 basic.showNumber(station_number)
@@ -29,8 +27,6 @@ basic.showNumber(station_number)
 * **A+B** sets ``outputchoice`` back to "station", deletes the saved data and shows the station number again.
 
 Pressing A or B does not delete the saved data. Only A+B does.
-
-#### ~ tutorialhint
 
 ```blocks
 let station_number = 1
@@ -57,8 +53,6 @@ input.onButtonPressed(Button.AB, function () {
 * If ``outputchoice`` is "A", it plots a bar graph. A full screen is 35 °C.
 * If ``outputchoice`` is "B", it shows the number.
 
-#### ~ tutorialhint
-
 ```blocks
 let outputchoice = "station"
 let inputcurrent = 0
@@ -76,8 +70,6 @@ basic.forever(function () {
 ## Sending and saving the data
 
 ``||loops:every 1000 ms||`` runs once a second, on its own timer. While ``outputchoice`` is "A" or "B", it reads the sensor into ``inputcurrent``, writes it to the computer and saves it to the micro:bit's data log, in the file MY_DATA. If the micro:bit is plugged into a computer, you can graph the readings with ``|Show data Device|``.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "station"

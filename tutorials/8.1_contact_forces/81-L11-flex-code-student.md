@@ -9,8 +9,6 @@ This is the computer code used on the micro:bit for the Flex Sensor System. Look
 * What output does this computer code produce? (You can check your ideas with the micro:bit.)
 * What parts of this code work together to produce this output?
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -50,8 +48,6 @@ The pink/solid boxes are the ``||basic:on start||`` block and the ``||input:on b
 
 * How would we describe what is happening in the two related blocks of code (for the two pink/solid boxes)?
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -72,8 +68,6 @@ The blue/dotted boxes are the ``||input:on button A pressed||`` block and the ``
 
 * How would we describe what is happening in the two related blocks of code (for the two blue/dotted boxes)?
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 input.onButtonPressed(Button.A, function () {
@@ -93,8 +87,6 @@ basic.forever(function () {
 The yellow/dashed boxes are the ``||input:on button B pressed||`` block and the ``||logic:if output = "B"||`` part of ``||basic:forever||``.
 
 * How would we describe what is happening in the two related blocks of code (for the two yellow/dashed boxes)?
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""

@@ -11,8 +11,6 @@ This is the program for the seven **water pump** stations in Lesson 16. Each mic
 * **A** sets ``outputchoice`` to "A" and clears the screen. The micro:bit starts checking the soil.
 * **A+B** sets ``outputchoice`` back to "station" and shows a check. The pump only runs in half-second bursts, so it stops on its own.
 
-#### ~ tutorialhint
-
 ```blocks
 let outputchoice = ""
 input.onButtonPressed(Button.A, function () {
@@ -32,8 +30,6 @@ input.onButtonPressed(Button.AB, function () {
 * 50% or wetter: happy face, pump off.
 * Between 20% and 50%: straight face, pump off.
 * 20% or less (dry): sad face, and the pump runs for half a second. It keeps running in short bursts until the soil is wetter.
-
-#### ~ tutorialhint
 
 ```blocks
 let input2 = 0

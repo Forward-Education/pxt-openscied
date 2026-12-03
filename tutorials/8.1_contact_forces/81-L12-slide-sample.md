@@ -12,8 +12,6 @@ It is OpenSciEd's program, moved to the current OpenSciEd extension (v1.0.2).
 
 * ``status`` starts as "home". **A** = setup, **B** = test, **A+B** = home.
 
-#### ~ tutorialhint
-
 ```blocks
 let status = ""
 status = "home"
@@ -36,8 +34,6 @@ The loop reads ``slider1 %`` into a variable over and over.
 * **Test** shows a happy face over 50% and a sad face otherwise. Groups change 50 to the boundary they found. A+B = home (house).
 
 Push the slider back to its starting point before each launch.
-
-#### ~ tutorialhint
 
 ```blocks
 let inputslide = 0

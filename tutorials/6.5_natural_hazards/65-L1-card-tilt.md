@@ -13,8 +13,6 @@ This sample program uses the accelerometer, which can also tell how the micro:bi
 
 Both angles are 0 degrees when the micro:bit is facing upward. This program shows the pitch on the display and sends pitch and roll to the computer for graphing.
 
-#### ~ tutorialhint
-
 ```blocks
 basic.forever(function () {
     serial.writeValue("pitch", input.rotation(Rotation.Pitch))

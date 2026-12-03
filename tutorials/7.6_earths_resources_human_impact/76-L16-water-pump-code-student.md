@@ -16,8 +16,6 @@ To annotate the code, right-click a block, choose **Add Comment**, and type your
 
 This is the soil moisture sensor code. Compare it with the water pump + soil moisture code.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 3
 let outputchoice = "station"

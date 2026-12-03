@@ -19,8 +19,6 @@ To annotate the code, right-click a block, choose **Add Comment**, and type your
 
 This is the soil moisture sensor code. Compare it with the temperature sensor code.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 3
 let outputchoice = "station"
@@ -73,8 +71,6 @@ basic.forever(function () {
 ## Temperature sensor code
 
 This is the temperature sensor code you examined before.
-
-#### ~ tutorialhint
 
 ```blocks
 let station_number = 1

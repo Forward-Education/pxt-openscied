@@ -10,8 +10,6 @@ Students' code does not need to look like this.
 
 Example A uses configuration A on slide O: two **if** blocks. The test goes inside the loop, just before ``||music:ring tone||``, so the speaker is chosen again for every note.
 
-#### ~ tutorialhint
-
 ```blocks
 let f = 0
 input.onButtonPressed(Button.B, function () {
@@ -43,8 +41,6 @@ input.onButtonPressed(Button.B, function () {
 
 In the logo loop, the test goes after ``||variables:set f||`` and before ``||music:ring tone||``.
 
-#### ~ tutorialhint
-
 ```blocks
 let f = 0
 input.onLogoEvent(TouchButtonEvent.Pressed, function () {
@@ -74,8 +70,6 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 ## Example B: if / else if
 
 Example B uses configuration C on slide O: **if / else if**, in the same places.
-
-#### ~ tutorialhint
 
 ```blocks
 let f = 0

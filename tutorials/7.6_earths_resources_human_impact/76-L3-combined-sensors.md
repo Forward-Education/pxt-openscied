@@ -16,8 +16,6 @@ Three functions each return one reading:
 * ``calcAbsHumidity``: the absolute humidity in g/m³, worked out from the temperature and relative humidity.
 * ``readSoil``: the soil moisture as a whole-number percentage.
 
-#### ~ tutorialhint
-
 ```blocks
 function calcAbsHumidity () {
     let tempC = opensciedModules.bmeTemperature.temperature()
@@ -38,8 +36,6 @@ function readSoil () {
 * Starting deletes the old data and shows a check.
 * Stopping shows a smiley. The data stays on the micro:bit.
 
-#### ~ tutorialhint
-
 ```blocks
 let logging = false
 input.onButtonPressed(Button.AB, function () {
@@ -57,8 +53,6 @@ input.onButtonPressed(Button.AB, function () {
 ## Showing a reading
 
 **A**, **B** and the **logo** set ``outputchoice``. ``||basic:forever||`` then scrolls the temperature, the absolute humidity or the soil moisture.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "none"
@@ -99,8 +93,6 @@ function readSoil () {
 ## Sending and saving the data
 
 Once a second while ``logging`` is on, ``||loops:every 1000 ms||`` reads the three sensors into ``inputcurrenttemp``, ``abshumidityrounded`` and ``inputcurrentsoil``, writes them to the computer (graph them with ``|Show data Device|`` if the micro:bit is plugged in) and saves them. The file MY_DATA gets the columns Temperature (C), Absolute humidity (g/m3) and Soil moisture (%), which match the sample data sheet.
-
-#### ~ tutorialhint
 
 ```blocks
 let logging = false

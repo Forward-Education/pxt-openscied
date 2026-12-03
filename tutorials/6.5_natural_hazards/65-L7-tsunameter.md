@@ -12,8 +12,6 @@ Students change this program on day 2, using the student tutorial. The next step
 
 ``||basic:on start||`` sets the radio group to 1, the same group the buoys send on. It sets ``status`` to "L", for local data from the magnet and ruler, and shows **L**.
 
-#### ~ tutorialhint
-
 ```blocks
 let status = ""
 radio.setGroup(1)
@@ -24,8 +22,6 @@ basic.showString(status)
 ## Button A: zero the reading
 
 Pressing **A** takes the current reading as calm water height. Students do this with the magnet on the 20 cm mark. The micro:bit shows a dash and plays a short note.
-
-#### ~ tutorialhint
 
 ```blocks
 let BUOYinput = 0
@@ -45,8 +41,6 @@ input.onButtonPressed(Button.A, function () {
 * In local mode, it estimates the distance to the magnet: the cube root of the magnetic force, multiplied by 1000 and rounded. The buoy height is that value minus the zeroed value.
 * It keeps the biggest height so far in ``maxBUOYheight``.
 * It sends the height to the computer with the name "Height", which students graph with ``|Show data Device|``.
-
-#### ~ tutorialhint
 
 ```blocks
 let BUOYheight = 0
@@ -73,8 +67,6 @@ Pressing **B** switches between local mode (**L**) and wireless mode (**W**), an
 In wireless mode, ``||radio:on radio received name value||`` takes each reading sent by the buoy over the wave tank, stores it as ``BUOYheight`` and graphs it as "Sensor0" or "Sensor1".
 
 Storing the reading as ``BUOYheight`` is the one change from OpenSciEd's program. Without it, wireless mode graphed the buoy data, but the warning kept checking the last local reading, so it did not respond to the wave tank.
-
-#### ~ tutorialhint
 
 ```blocks
 let BUOYheight = 0
@@ -103,8 +95,6 @@ radio.onReceivedValue(function (name, value) {
 
 * Every 2 seconds, in wireless mode, the program calls ``DisplayNewWarning``. In both modes it then clears the display and resets ``maxBUOYheight``.
 * Touching the logo calls ``DisplayNewWarning`` at any time, so students can test their warning in local mode.
-
-#### ~ tutorialhint
 
 ```blocks
 let maxBUOYheight = 0

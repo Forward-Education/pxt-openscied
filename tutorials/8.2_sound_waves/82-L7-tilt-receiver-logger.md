@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 Set ``myradiogroup`` to the number of the tilt sensor at this station, so both micro:bits use the same radio group. ``||basic:on start||`` writes "Startup" to Show data, sets the radio group and shows a heart.
 
-#### ~ tutorialhint
-
 ```blocks
 let goreceived = false
 let myradiogroup = 0
@@ -29,8 +27,6 @@ basic.showIcon(IconNames.Heart)
 * **A** sends "A" to the tilt sensor to start a closed run, writes "Countdown...." to Show data and shows a happy face.
 * **B** does the same for an open run: it sends "B" to the tilt sensor, writes "Countdown...." to Show data and shows a happy face. (Fix to OpenSciEd's program, where B only sent "B", so open runs were not marked in Show data.)
 * **A+B** shows "R", then the radio group number, then clears the screen.
-
-#### ~ tutorialhint
 
 ```blocks
 let goreceived = false
@@ -67,8 +63,6 @@ function showRadioGroup () {
 
 The starting angle arrives first ("InitDeg") and starts a new line in Show data. Each angle that follows is written with the starting angle: "current angle, starting angle". Students download these as a CSV file for the data table.
 
-#### ~ tutorialhint
-
 ```blocks
 let initialangle = 0
 let currentangle = 0
@@ -85,8 +79,6 @@ radio.onReceivedNumber(function (receivedNumber) {
 ## Radio messages
 
 The receiver shows the countdown and the "+" from the tilt sensor. When the run ends ("stop"), it shows a check mark.
-
-#### ~ tutorialhint
 
 ```blocks
 let goreceived = false

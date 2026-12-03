@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` sets ``station_name`` to "F", sets ``output`` to "station" and shows the station name. **A+B** sets ``output`` back to "station" and shows the name again.
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -29,8 +27,6 @@ input.onButtonPressed(Button.AB, function () {
 ## Buttons A and B
 
 **A** sets ``output`` to "A". **B** sets ``output`` to "B".
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""
@@ -51,8 +47,6 @@ input.onButtonPressed(Button.B, function () {
 * If it is "B", it shows a face: happy when the bend is under 8% (8% or less), asleep when it is over 8% and under 15%, sad when it is over 15%.
 
 Students change the 8 and 15 in Lesson 11.
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""

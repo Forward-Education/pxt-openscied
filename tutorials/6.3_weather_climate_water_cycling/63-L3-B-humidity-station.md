@@ -16,8 +16,6 @@ The next steps explain each part of the program. The last step downloads it to t
 
 It shows the letter **H** on the display, so you can tell which station this micro:bit belongs to. Nothing is measured or saved yet. The program waits for button **A**.
 
-#### ~ tutorialhint
-
 ```blocks
 basic.showString("H")
 ```
@@ -29,8 +27,6 @@ The ``readAbsoluteHumidity`` function is the part that reads the sensor. The res
 It reads the temperature and the relative humidity from the sensor, calculates the absolute humidity in grams of water per cubic meter of air, and rounds it to two decimal places.
 
 Absolute humidity is used on purpose. In Lesson 6 students use this same sensor in a system that is being heated, and absolute humidity gives better data there, because relative humidity changes with temperature even when the amount of water in the air stays the same. Students read about the two measures later in the unit.
-
-#### ~ tutorialhint
 
 ```blocks
 function readAbsoluteHumidity () {
@@ -49,8 +45,6 @@ Pressing **A** starts a new set of readings.
 
 Because the old log is cleared each time, every group starts with an empty log.
 
-#### ~ tutorialhint
-
 ```blocks
 let logging = false
 input.onButtonPressed(Button.A, function () {
@@ -68,8 +62,6 @@ input.onButtonPressed(Button.A, function () {
 ``||loops:every 1000 ms||`` runs once a second. If logging is on, it saves one reading to the data log.
 
 This is why the data log shows about one reading per second, which is what the Teacher Edition tells students to expect when they look at the time between data points.
-
-#### ~ tutorialhint
 
 ```blocks
 let logging = false
@@ -90,8 +82,6 @@ loops.everyInterval(1000, function () {
 
 This runs separately from the saving. However long the number takes to scroll, a reading is still saved every second.
 
-#### ~ tutorialhint
-
 ```blocks
 let logging = false
 function readAbsoluteHumidity () {
@@ -108,8 +98,6 @@ basic.forever(function () {
 ## Buttons A+B
 
 Pressing **A** and **B** together stops the logging and shows a smiley face. The readings stay in the data log until someone presses **A** again.
-
-#### ~ tutorialhint
 
 ```blocks
 let logging = false

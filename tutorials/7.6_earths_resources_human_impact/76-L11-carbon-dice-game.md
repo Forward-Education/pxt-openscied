@@ -10,8 +10,6 @@ A student joins a reservoir with a button: **A** = Atmosphere, **B** = Plants & 
 
 Each button calls ``joinReservoir`` with its reservoir. ``showReservoir`` scrolls the reservoir's short name twice (At, PA, SD, FF) and leaves its first letter on the screen.
 
-#### ~ tutorialhint
-
 ```blocks
 let ATMOSPHERE = 0
 let PLANTS_ANIMALS = 1
@@ -55,8 +53,6 @@ A shake rolls a number from 1 to 6 and shows it.
 * When the carbon moves, an arrow appears before the new reservoir.
 
 Shaking before joining a reservoir shows **?**.
-
-#### ~ tutorialhint
 
 ```blocks
 let ATMOSPHERE = 0

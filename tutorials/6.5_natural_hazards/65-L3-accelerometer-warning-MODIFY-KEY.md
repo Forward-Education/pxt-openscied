@@ -16,8 +16,6 @@ Only ``DisplayNewWarning`` is different from the starter program. The if block i
 
 A micro:bit lying still reads about 1000 mg, and the strongest reading is 8000 mg.
 
-#### ~ tutorialhint
-
 ```blocks
 let maxinput = 0
 function DisplayNewWarning () {

@@ -15,8 +15,6 @@ Only ``DisplayNewWarning`` is different from the starter program. The if block i
 
 Students find their own numbers by zeroing the reading with the magnet on the 20 cm mark and watching the graph as they move the magnet between 18 cm and 22 cm.
 
-#### ~ tutorialhint
-
 ```blocks
 let maxBUOYheight = 0
 function DisplayNewWarning () {

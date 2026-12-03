@@ -35,8 +35,6 @@ Make a variable called ``startPressure``.
 
 Pressing **A** now sets a new starting point.
 
-#### ~ tutorialhint
-
 ```blocks
 let startPressure = 0
 input.onButtonPressed(Button.A, function () {
@@ -53,8 +51,6 @@ Make a variable called ``change``.
 * In ``||loops:every 1000 ms||``, after the pressure is read, set ``change`` to the reading minus ``startPressure``.
 * Add a second ``||radio:radio send value||`` block that sends ``change`` with the name "change".
 * In ``||basic:forever||``, show ``change`` instead of the reading.
-
-#### ~ tutorialhint
 
 ```blocks
 let sensorinput = 0

@@ -16,8 +16,6 @@ The next steps explain each part of the program. The last steps download it to t
 * The LCD Screen starts and shows "press A or B".
 * ``station`` is set to "L", ``duration`` to 0 and ``outputchoice`` to "station", and the micro:bit shows the letter **L**.
 
-#### ~ tutorialhint
-
 ```blocks
 let outputchoice = ""
 let duration = 0
@@ -42,8 +40,6 @@ basic.showString(station)
 * The micro:bit shows a heart and the LCD says "timer ready.".
 
 Students press B before every trial, as the Lab Procedure Flowcharts say.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = ""
@@ -80,8 +76,6 @@ input.onButtonPressed(Button.B, function () {
 
 To test a station, press B, then block the light with the cart for about 4 seconds. The LCD should show about 4.0. Dim the room lights if the readings are unsteady.
 
-#### ~ tutorialhint
-
 ```blocks
 let outputchoice = ""
 let sensorinput = 0
@@ -117,8 +111,6 @@ basic.forever(function () {
 
 * **A** clears both screens; the forever loop then shows a bar graph of the light level, for lining up the flashlight with the sensor.
 * **A+B** shows the station letter and clears the LCD.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = ""

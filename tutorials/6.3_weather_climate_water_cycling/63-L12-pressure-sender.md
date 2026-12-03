@@ -18,8 +18,6 @@ Students make sense of this same program in class, using the student tutorial li
 * Any number from 0 to 255 works. The receiver micro:bit must use the same number, or the two will not hear each other.
 * It shows a **P** on the display, for pressure.
 
-#### ~ tutorialhint
-
 ```blocks
 let radiogroupnumber = 12
 radio.setGroup(radiogroupnumber)
@@ -41,8 +39,6 @@ basic.showLeds(`
 
 The same sensor can also measure humidity and temperature. Swapping the pressure block for one of those would send a different measurement.
 
-#### ~ tutorialhint
-
 ```blocks
 let sensorinput = 0
 loops.everyInterval(1000, function () {
@@ -57,8 +53,6 @@ loops.everyInterval(1000, function () {
 
 This runs separately from the sending. However long the number takes to scroll, a new reading still goes out every second, so the graph on your computer keeps up during the syringe demonstration.
 
-#### ~ tutorialhint
-
 ```blocks
 let sensorinput = 0
 basic.forever(function () {
@@ -71,8 +65,6 @@ basic.forever(function () {
 Pressing **B** shows the radio group number.
 
 If the two micro:bits do not seem to be communicating, press **B** on each one and check that both show the same number.
-
-#### ~ tutorialhint
 
 ```blocks
 let radiogroupnumber = 0

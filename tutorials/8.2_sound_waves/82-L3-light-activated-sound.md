@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` sets the volume to 127. The maximum value for volume is 255.
 
-#### ~ tutorialhint
-
 ```blocks
 music.setVolume(127)
 ```
@@ -27,8 +25,6 @@ music.setVolume(127)
 * **200 or more** (bright): an umbrella and the soaring sound.
 
 In Lesson 3, students may change the 130 and 200 light levels, the volume, or the sounds.
-
-#### ~ tutorialhint
 
 ```blocks
 basic.forever(function () {

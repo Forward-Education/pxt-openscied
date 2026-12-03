@@ -15,8 +15,6 @@ At the end of day 2, the class decides where the radio blocks go. Download the c
 
 The receivers need no changes.
 
-#### ~ tutorialhint
-
 ```blocks
 let OUTPUT = 0
 let HUMIDITY = 0

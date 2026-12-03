@@ -10,8 +10,6 @@ To annotate the code, right-click a block, choose **Add Comment**, and type your
 
 ## On start and buttons
 
-#### ~ tutorialhint
-
 ```blocks
 let output = ""
 let station_name = ""
@@ -32,8 +30,6 @@ input.onButtonPressed(Button.AB, function () {
 ```
 
 ## Forever and free fall
-
-#### ~ tutorialhint
 
 ```blocks
 let output = ""

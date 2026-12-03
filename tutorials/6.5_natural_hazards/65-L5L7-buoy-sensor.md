@@ -16,8 +16,6 @@ In ``||basic:on start||``, change the number in ``set sensorid to 0``: two micro
 
 The next block turns the number into text (``idlabel``). The buoy sends its readings under that name.
 
-#### ~ tutorialhint
-
 ```blocks
 let idlabel = ""
 let sensorid = 0
@@ -30,8 +28,6 @@ idlabel = convertToText(sensorid)
 ``||basic:on start||`` sets the radio group to 1, the same as the data hub, and calls ``ResetValues``. Then it clears the display after half a second.
 
 ``ResetValues`` beeps, shows the sensor number and takes the buoy's starting position (``initdistance``), which counts as calm water. It clears the counters and flags and sets ``senddata`` to true, so the buoy starts sending. It runs again each time the hub sends A or B.
-
-#### ~ tutorialhint
 
 ```blocks
 let senddata = false
@@ -90,8 +86,6 @@ function CalculateMagnetPosition () {
 
 The force gets weaker with distance, so the square root makes the number change more evenly as the buoy rises and falls.
 
-#### ~ tutorialhint
-
 ```blocks
 let mdistance = 0
 let mforceiny = 0
@@ -113,8 +107,6 @@ function CalculateMagnetPosition () {
 
 * **A** or **B**: the micro:bit shows the letter, then calls ``ResetValues`` and starts sending.
 * **X**: it shows a cross, plays a low note and clears the display.
-
-#### ~ tutorialhint
 
 ```blocks
 let senddata = false
@@ -182,8 +174,6 @@ function CalculateMagnetPosition () {
 ``checkDataToSend`` sends ``nowposition`` by radio, named with ``idlabel``. In B mode, it first calls ``checkForExtremes``, which watches for the first wave crest: the position rises above 800 and comes back down to 0. Once the crest has passed, ``samplecounter`` counts five more readings, then ``EndDataCollection`` plays a tone, shows a check mark, stops sending and sends the sensor number to say it has finished.
 
 Some parts of the program are not used: the trough and the highest and lowest positions that ``checkForExtremes`` records, ``wavecomplete`` and the ``ShowSensor`` function. They do no harm.
-
-#### ~ tutorialhint
 
 ```blocks
 let senddata = false

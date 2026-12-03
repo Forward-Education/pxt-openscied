@@ -14,8 +14,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` sets the radio group and shows a heart.
 
-#### ~ tutorialhint
-
 ```blocks
 let myradiogroup = 0
 myradiogroup = 1
@@ -28,8 +26,6 @@ basic.showIcon(IconNames.Heart)
 * **A** starts a **closed** run: angles are sent from the first full vibration of the stick.
 * **B** starts an **open** run: angles are sent from the start of the run.
 * **A+B** shows "T", then the radio group, then a heart. Use it to check each station.
-
-#### ~ tutorialhint
 
 ```blocks
 let recentangleavg = 0
@@ -126,8 +122,6 @@ function CalculateTiltAngle () {
 
 The receiver's A, B and A+B buttons send "A", "B" or "A+B" by radio, and the tilt sensor does the same as when its own buttons are pressed. Students can start a run from the computer.
 
-#### ~ tutorialhint
-
 ```blocks
 let recentangleavg = 0
 let sum3angles = 0
@@ -222,8 +216,6 @@ function CalculateTiltAngle () {
 
 ``StartingSettings`` shows a happy face, resets the counts and records the starting angle (``RecordInitialAngle`` also starts the smallest and largest angles there, and sends the starting angle to the receiver as "InitDeg"). Then ``Countdown`` shows 3, 2, 1 on both micro:bits, then "+". Students release the stick at 1. Half a second after the "+", the run starts.
 
-#### ~ tutorialhint
-
 ```blocks
 let recentangleavg = 0
 let sum3angles = 0
@@ -297,8 +289,6 @@ function CalculateTiltAngle () {
 
 ``CalculateTiltAngle`` reads the roll and shifts it so the micro:bit lying face down reads 90 degrees. It keeps the smallest and largest angles, and averages the current angle with the last 2 angles (``UpdatePastAngles`` keeps those). The average, to the tenths place, is what is sent to the receiver.
 
-#### ~ tutorialhint
-
 ```blocks
 let recentangleavg = 0
 let sum3angles = 0
@@ -339,8 +329,6 @@ The outer **if** (largest angle minus smallest angle more than 2) waits until th
 
 **Fix to OpenSciEd's program:** ``RecordInitialAngle`` sets ``minangle`` and ``maxangle`` to the starting angle at the start of each run. In OpenSciEd's program they started at 0 and were never reset, so this check was already true at the first reading.
 
-#### ~ tutorialhint
-
 ```blocks
 let interval = 0
 let maxstoptime = 0
@@ -379,8 +367,6 @@ function TimeIntervalTracker () {
 ## Forever: the run
 
 During a run, ``||basic:forever||`` measures the angle, checks for a cycle and sends the angle to the receiver. In a closed run, angles are sent only after the first crossing. After 10 seconds, it sends "stop" and shows the frequency. The frequency keeps scrolling until the next run or A+B.
-
-#### ~ tutorialhint
 
 ```blocks
 let interval = 0
@@ -480,8 +466,6 @@ function TimeIntervalTracker () {
 **Fixes to OpenSciEd's program:** N crossings of the starting angle make N - 1 full cycles (count the spaces between peaks on a graph), so the frequency is (``numberofcycles`` - 1) / ``totaltimeintervals``. The original divided N by the time, which read about 7% high. The display also rounds the frequency to hundredths, so it shows 1.43 instead of 1.4285714. With these fixes the readout should be close to the sample graphs (about 1.4 Hz for the long yardstick and 2.05 Hz for the short one). This has not yet been checked on a real stick.
 
 In Lesson 8 the class makes this number clearer by adding a label, such as "f=", with a ``||basic:show string||`` block just before ``||basic:show number||``.
-
-#### ~ tutorialhint
 
 ```blocks
 let frequency = 0

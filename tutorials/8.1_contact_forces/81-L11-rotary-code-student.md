@@ -10,8 +10,6 @@ To annotate the code, right-click a block, choose **Add Comment**, and type your
 
 ## On start and buttons
 
-#### ~ tutorialhint
-
 ```blocks
 let station_name = ""
 station_name = "R"
@@ -29,8 +27,6 @@ input.onButtonPressed(Button.AB, function () {
 ```
 
 ## Turning the dial
-
-#### ~ tutorialhint
 
 ```blocks
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Clockwise, function () {

@@ -12,8 +12,6 @@ The next steps explain each part of the program. The last steps download it to t
 
 The first two blocks choose the speaker: ``||music:set built-in speaker||`` turns the micro:bit's own speaker on or off, and ``||pins:set audio pin enabled||`` turns the sound on P0 (the external speaker) on or off. **A** turns the built-in speaker on and the pin off. Then it plays 100 Hz three times, halving the volume each time.
 
-#### ~ tutorialhint
-
 ```blocks
 let v = 0
 input.onButtonPressed(Button.A, function () {
@@ -40,8 +38,6 @@ input.onButtonPressed(Button.A, function () {
 
 **B** also uses the built-in speaker. It plays 8 notes, starting at 40 Hz and doubling each time. Listen for the low notes the built-in speaker can hardly play.
 
-#### ~ tutorialhint
-
 ```blocks
 let f = 0
 input.onButtonPressed(Button.B, function () {
@@ -64,8 +60,6 @@ input.onButtonPressed(Button.B, function () {
 ## Logo
 
 The **logo** turns the built-in speaker off and the pin on, so it plays through the external speaker. It plays 6 random pitches between 40 and 1000 Hz, each for a random length of time.
-
-#### ~ tutorialhint
 
 ```blocks
 let f = 0

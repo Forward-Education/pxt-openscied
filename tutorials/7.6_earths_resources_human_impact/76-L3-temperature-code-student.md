@@ -18,8 +18,6 @@ The hint shows this portion of the code.
 
 Be prepared to share your ideas with the class.
 
-#### ~ tutorialhint
-
 ```blocks
 let station_number = 1
 basic.showNumber(station_number)
@@ -35,8 +33,6 @@ Examine the button A blocks. The hint shows them.
 * What other inputs and outputs are there?
 
 To annotate the code, right-click a block, choose **Add Comment**, and type your note in the comment box.
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "station"
@@ -61,8 +57,6 @@ Examine the button B blocks. The hint shows them.
 
 * How are the variables similar or different from those in the button A blocks?
 * What other inputs and outputs are there?
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "station"
@@ -89,8 +83,6 @@ basic.forever(function () {
 The hint shows this portion of the code.
 
 * What do you think this portion of the code does that we have not already explained?
-
-#### ~ tutorialhint
 
 ```blocks
 let outputchoice = "station"
