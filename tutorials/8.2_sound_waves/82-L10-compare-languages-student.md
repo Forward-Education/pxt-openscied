@@ -1,6 +1,6 @@
 # 8.2 L10: Compare computer languages
 
-## Compare Computer Languages
+## Compare Computer Languages @showdialog
 
 **On your own**
 

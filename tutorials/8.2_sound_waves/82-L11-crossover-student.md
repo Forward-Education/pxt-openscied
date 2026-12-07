@@ -1,18 +1,18 @@
 # 8.2 L11: Crossover code
 
-## Part A: Set up hardware
+## Part A: Set up hardware @showdialog
 
 Connect the external amplified speaker to the micro:bit with alligator clips, as Part A of the Crossover Redesign Investigation shows. Keep the micro:bit plugged into the computer during this investigation. The computer is the power source for both the micro:bit and the external speaker.
 
 Log into a MakeCode account, so that any modifications your group makes will be saved.
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

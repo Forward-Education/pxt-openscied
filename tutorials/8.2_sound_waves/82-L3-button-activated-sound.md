@@ -1,6 +1,6 @@
 # 8.2 L3: Button-activated sound source (teacher setup)
 
-## Before you start
+## Before you start @showdialog
 
 This is the program for the **button-activated sound source** in the Lesson 3 Sound Movement Investigations. You download the same program to 2 micro:bits. Each one runs on a CHARGE pack connected with a JST cable.
 
@@ -53,13 +53,13 @@ radio.onReceivedString(function (receivedString) {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

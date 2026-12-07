@@ -28,13 +28,13 @@ What might some of the blocks for each procedure of this code be doing?
 
 How could we make it clearer that the number scrolling on the LED screen is the frequency? Try your class's ideas.
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

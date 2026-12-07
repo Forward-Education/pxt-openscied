@@ -1,6 +1,6 @@
 # 8.2 L11: Dual-speaker system (teacher setup)
 
-## Before you start
+## Before you start @showdialog
 
 This is the **dual-speaker system** program for Lesson 11 (OpenSciEd's program). You download it to the micro:bits for the two Day 1 Dual-speaker Demonstrations and to each Day 2 Crossover Redesign Investigation station. The external amplified speaker connects to P0, 3V and GND with alligator clips. Keep the micro:bit plugged into the computer: it powers the micro:bit and the speaker.
 
@@ -79,13 +79,13 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

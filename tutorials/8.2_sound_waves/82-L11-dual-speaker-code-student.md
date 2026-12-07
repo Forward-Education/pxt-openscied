@@ -1,6 +1,6 @@
 # 8.2 L11: Dual-speaker system code
 
-## Analyze and Interpret Code
+## Analyze and Interpret Code @showdialog
 
 **With a partner**
 

@@ -1,6 +1,6 @@
 # 6.5 L1: Sensor card sample, tilt
 
-## About this sample
+## About this sample @showdialog
 
 This sample program uses the accelerometer, which can also tell how the micro:bit is tilted. It goes with the Tilt card in the Sensor and Coding Cards.
 
@@ -21,13 +21,13 @@ basic.forever(function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.
@@ -40,7 +40,7 @@ Next, follow the steps to pair your micro:bit.
 2. Select ``|Show data Device|`` to see the graph.
 3. Tilt the micro:bit forwards, backwards and to the sides. Watch the number on the display and the two lines on the graph.
 
-## Ideas to try (besides your own)
+## Ideas to try (besides your own) @showdialog
 
 * Use the micro:bit as level
 * Change the display or tone based on the angle of tilt

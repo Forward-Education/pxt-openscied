@@ -1,6 +1,6 @@
 # 6.5 L1: Sensor card sample, magnetic force
 
-## About this sample
+## About this sample @showdialog
 
 This sample program uses the compass, the micro:bit's built-in magnetic sensor. It goes with the Magnetic Force card in the Sensor and Coding Cards.
 
@@ -22,13 +22,13 @@ basic.forever(function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.
@@ -41,7 +41,7 @@ Next, follow the steps to pair your micro:bit.
 2. Select ``|Show data Device|`` to see the graph.
 3. Bring a magnet slowly closer to the micro:bit, then move it away. The number gets bigger as the magnet gets closer. If the micro:bit asks you to tilt it to fill the screen, do that first: it is setting up the compass.
 
-## Ideas to try (besides your own)
+## Ideas to try (besides your own) @showdialog
 
 * Make an alarm that goes off when a magnet comes near
 * Change the display based on how close a magnet is to the micro:bit

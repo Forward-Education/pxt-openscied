@@ -1,6 +1,6 @@
 # 7.6 L3: Station 1, temperature (teacher setup)
 
-## Before you start
+## Before you start @showdialog
 
 This is the program for the **temperature station** (Station 1) in Lesson 3. You download the same program to all three temperature station micro:bits.
 
@@ -84,13 +84,13 @@ loops.everyInterval(1000, function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable. If the micro:bit is already in a Breakout Board, make sure the Breakout Board is turned on.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

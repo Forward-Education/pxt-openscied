@@ -1,6 +1,6 @@
 # 8.2 L13: Mosquito tone sample program (teacher)
 
-## Before you start
+## Before you start @showdialog
 
 This is the sample program from the optional **Revisit MakeCode Program** part of the Mosquito Tone Assessment answer key. It plays four high-pitched tones on the micro:bit's built-in speaker, one for each button and one for the logo. Each one also shows its own icon, so you can tell a tone is playing even if you cannot hear it.
 
@@ -61,13 +61,13 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

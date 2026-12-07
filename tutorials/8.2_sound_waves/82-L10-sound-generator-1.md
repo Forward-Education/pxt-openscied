@@ -1,6 +1,6 @@
 # 8.2 L10: Sound generator 1 (teacher setup)
 
-## Before you start
+## Before you start @showdialog
 
 This is the **Sound Generator 1** program for the Lesson 10 micro:bit Sound Comparison. You download it to one micro:bit for each pair of students. Each micro:bit runs on a charged CHARGE pack.
 
@@ -82,13 +82,13 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.

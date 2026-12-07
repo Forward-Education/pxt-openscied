@@ -1,6 +1,6 @@
 # 8.2 L11: Dual-speaker system code, sample annotations (teacher reference)
 
-## Before you start
+## Before you start @showdialog
 
 This is the dual-speaker system code with the **sample annotations** from the Lesson 11 Teacher Edition, written as comments. Use it as your guide for the Scientists Circle on slides K to M. Project your own copy of the students' dual-speaker system code tutorial and add comments as the class answers.
 

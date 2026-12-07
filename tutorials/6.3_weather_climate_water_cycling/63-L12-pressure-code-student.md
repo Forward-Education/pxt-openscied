@@ -20,7 +20,7 @@ What does each part, or block, do?
 
 How could this computer program help a dropsonde collect the data it needs?
 
-## Optional: show the change in pressure
+## Optional: show the change in pressure @showdialog
 
 The pressure reading is a big number, close to 1000. A small push on the syringe only changes it a little, and that is hard to spot.
 

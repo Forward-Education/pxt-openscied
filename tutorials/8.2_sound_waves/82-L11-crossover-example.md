@@ -1,6 +1,6 @@
 # 8.2 L11: Example crossover code (teacher reference)
 
-## Before you start
+## Before you start @showdialog
 
 This is OpenSciEd's **Example Crossover Code** for the Lesson 11 Crossover Redesign Investigation: two possible coding approaches to fully working code, using the conditionals on slide O. In both, inside the loops for button B and the logo, notes below 200 Hz go to the external speaker (the subwoofer) and the others go to the built-in speaker.
 
@@ -118,13 +118,13 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 ```
 
-## Plug in the micro:bit
+## Plug in the micro:bit @showdialog
 
 Plug the micro:bit into your computer with the USB cable.
 
 <img src="https://raw.githubusercontent.com/Forward-Education/pxt-openscied/main/tutorials/assets/pluganim.webp" alt="Plug micro:bit into USB port on computer" style="display: block; width: 40%; margin:auto;">
 
-## Pair the micro:bit
+## Pair the micro:bit @showdialog
 
 Click the three dots beside the ``|Download|`` button, then click on _Connect Device_.
 Next, follow the steps to pair your micro:bit.
