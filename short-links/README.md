@@ -18,7 +18,7 @@ Never rename or remove a slug once it is in lesson materials: the slides are pri
 DigitalOcean App Platform static site, connected to this repo:
 
 - Source directory: `short-links`
-- Build command: `node build.js`
+- Build command: `npm run build` (the `package.json` is what lets App Platform detect the site)
 - Output directory: `dist`
 - Error document: `404.html` (unknown links and the bare domain return 404)
 - Domain: `ose.forwardedu.com` (CNAME to the app)

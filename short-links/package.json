@@ -1,0 +1,8 @@
+{
+  "name": "ose-short-links",
+  "private": true,
+  "description": "Static redirect site for ose.forwardedu.com",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
