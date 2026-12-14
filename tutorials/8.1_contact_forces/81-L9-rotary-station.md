@@ -37,18 +37,18 @@ input.onButtonPressed(Button.B, function () {
 
 ## Turning the dial
 
-The dial position counts clicks. Each click is 18 degrees (20 clicks for a full turn).
+The ``||opensciedModules:dial1 angle (°)||`` block gives the angle from the start in degrees. Each click is 18 degrees (20 clicks for a full turn).
 
-* When the dial turns **clockwise**, the micro:bit plots a bar graph of the dial position (without its sign) x 18. A full bar is 360.
-* When the dial turns **counterclockwise**, the micro:bit shows a number: the dial position x 18, the angle from the start. It counts down as the stick turns back toward the start (for example 72, 54, 36, 18, 0 after five clicks clockwise) and goes below 0 past it (-18, -36). OpenSciEd's program showed the position x 18 minus 360 without its sign, which counted up whichever way the stick was; we changed that one block.
+* When the dial turns **clockwise**, the micro:bit plots a bar graph of the dial angle (without its sign). A full bar is 360.
+* When the dial turns **counterclockwise**, the micro:bit shows a number: the dial angle, the angle from the start. It counts down as the stick turns back toward the start (for example 72, 54, 36, 18, 0 after five clicks clockwise) and goes below 0 past it (-18, -36). OpenSciEd's program showed the position x 18 minus 360 without its sign, which counted up whichever way the stick was; we changed that one block.
 
 ```blocks
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Clockwise, function () {
-    led.plotBarGraph(Math.abs(opensciedModules.dial1.position()) * 18, 360)
+    led.plotBarGraph(Math.abs(opensciedModules.dial1.angle()), 360)
 })
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Counterclockwise, function () {
     // Counts down as the stick turns back toward the start, and below 0 past it.
-    basic.showNumber(opensciedModules.dial1.position() * 18)
+    basic.showNumber(opensciedModules.dial1.angle())
 })
 ```
 
@@ -74,19 +74,19 @@ Repeat the download for the second rotary station micro:bit. Then put each micro
 
 ```template
 // Rotary dial station, used in Lesson 9 and read and changed in Lesson 11. OpenSciEd's program on the current OpenSciEd
-// extension (v1.0.2), with one fix (Jeremy, Dec 1): turning counterclockwise counts the angle back down. On start and
+// extension (v1.1.3), with one fix (Jeremy, Dec 1): turning counterclockwise counts the angle back down. On start and
 // A+B show the station name "R". Turning the dial clockwise plots a bar graph of the angle from the start (each click is
-// 18 degrees; a full bar is 360). Turning it counterclockwise shows the angle from the start as a number (dial position
-// x 18), so it counts down as the stick comes back and goes below 0 past the start. A and B clear the screen.
+// 18 degrees; a full bar is 360). Turning it counterclockwise shows the angle from the start as a number (the dial
+// angle), so it counts down as the stick comes back and goes below 0 past the start. A and B clear the screen.
 input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
 })
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Clockwise, function () {
-    led.plotBarGraph(Math.abs(opensciedModules.dial1.position()) * 18, 360)
+    led.plotBarGraph(Math.abs(opensciedModules.dial1.angle()), 360)
 })
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Counterclockwise, function () {
     // Counts down as the stick turns back toward the start, and below 0 past it.
-    basic.showNumber(opensciedModules.dial1.position() * 18)
+    basic.showNumber(opensciedModules.dial1.angle())
 })
 input.onButtonPressed(Button.AB, function () {
     basic.clearScreen()
@@ -101,5 +101,5 @@ basic.showString(station_name)
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

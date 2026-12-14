@@ -48,12 +48,11 @@ input.onButtonPressed(Button.AB, function () {
 
 ## Absolute humidity
 
-The BME280 sensor measures relative humidity. ``calcAbsHumidity`` uses the temperature and the relative humidity to work out the **absolute humidity**, in grams of water per cubic metre of air (g/m³), rounded to two decimal places. The unit's investigations use absolute humidity.
+The BME280 sensor measures relative humidity. ``calcAbsHumidity`` reads the **absolute humidity** block, which works it out from the temperature and the relative humidity, in grams of water per cubic metre of air (g/m³), rounded to two decimal places. The unit's investigations use absolute humidity.
 
 ```blocks
 function calcAbsHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 ```
 
@@ -78,8 +77,7 @@ basic.forever(function () {
     basic.pause(200)
 })
 function calcAbsHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 ```
 
@@ -99,8 +97,7 @@ loops.everyInterval(1000, function () {
     }
 })
 function calcAbsHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 ```
 
@@ -132,8 +129,7 @@ let station_number = 2
 let outputchoice = "station"
 let inputcurrent = 0
 function calcAbsHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 input.onButtonPressed(Button.A, function () {
     outputchoice = "A"
@@ -170,6 +166,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 ```

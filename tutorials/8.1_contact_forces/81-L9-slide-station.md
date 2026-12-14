@@ -93,7 +93,7 @@ Repeat the download for the second slide station micro:bit. Then put each micro:
 
 ```template
 // Slide station, used in Lesson 9 and read and changed in Lesson 11. OpenSciEd's program with two changes: it uses the
-// current version of the OpenSciEd extension (v1.0.2), and two volume numbers are corrected.
+// current version of the OpenSciEd extension (v1.1.3), and two volume numbers are corrected.
 // On start and A+B show the station name "S". A = bar graph of the slider position, silent. B = Middle C at a volume set
 // by the slider (bottom = 0, top = 255). Logo = Middle C at the maximum volume (255).
 // Corrections: B maps the slider position (0 to 100) onto the full volume range (0 to 255); it used the position as the
@@ -135,5 +135,5 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

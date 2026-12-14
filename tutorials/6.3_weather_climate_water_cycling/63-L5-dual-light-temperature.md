@@ -18,7 +18,7 @@ function readLight () {
     return opensciedModules.round(opensciedModules.light1.illuminance(), 1)
 }
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 input.onButtonPressed(Button.A, function () {
     display = "light"
@@ -78,14 +78,14 @@ input.onButtonPressed(Button.A, function () {
 
 Pressing **B** switches to temperature mode. The display scrolls "F:" and the temperature in degrees Fahrenheit.
 
-The ``readTemperatureF`` function reads the probe in degrees Celsius, converts the reading to degrees Fahrenheit and rounds it to one decimal place.
+The ``readTemperatureF`` function reads the probe in degrees Fahrenheit (the °F option on the temperature block) and rounds it to one decimal place.
 
 The one decimal place matters. In the Dual Sensor Procedure, students wait until two readings in a row are within 0.2 °F of each other before they record the temperature.
 
 ```blocks
 let display = "menu"
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 input.onButtonPressed(Button.B, function () {
     display = "temperature"
@@ -134,7 +134,7 @@ function readLight () {
     return opensciedModules.round(opensciedModules.light1.illuminance(), 1)
 }
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 input.onButtonPressed(Button.A, function () {
     display = "light"
@@ -174,5 +174,5 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

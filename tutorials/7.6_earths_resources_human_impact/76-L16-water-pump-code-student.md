@@ -111,6 +111,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 ```

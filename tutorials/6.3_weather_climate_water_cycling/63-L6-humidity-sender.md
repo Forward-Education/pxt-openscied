@@ -55,14 +55,13 @@ input.onButtonPressed(Button.A, function () {
 
 ``||loops:every 1000 ms||`` runs once a second. If sending is on, it sends the humidity by radio, with the name "sensor 1" or "sensor 2" so the receiver can tell the two hoods apart.
 
-The ``readAbsoluteHumidity`` function reads the temperature and the relative humidity from the sensor, calculates the absolute humidity in grams of water per cubic meter of air, and rounds it to two decimal places. It is the same calculation used at Station B in Lesson 3.
+The ``readAbsoluteHumidity`` function reads the absolute humidity in grams of water per cubic meter of air from the sensor (the extension calculates it from the temperature and the relative humidity), and rounds it to two decimal places. It is the same calculation used at Station B in Lesson 3.
 
 ```blocks
 let sensorNumber = 1
 let sending = false
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 loops.everyInterval(1000, function () {
     if (sending) {
@@ -80,8 +79,7 @@ This runs separately from the sending. However long the number takes to scroll, 
 ```blocks
 let sending = false
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 basic.forever(function () {
     if (sending) {
@@ -138,8 +136,7 @@ let stationNumber = 3
 let sensorNumber = 1
 let sending = false
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 input.onButtonPressed(Button.A, function () {
     basic.showNumber(sensorNumber)
@@ -165,6 +162,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 radio=radio
 ```

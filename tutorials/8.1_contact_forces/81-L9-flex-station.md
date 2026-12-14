@@ -4,7 +4,7 @@
 
 This is the program for the **flex station** in the Lesson 9 Five Sensors Lab. You download the same program to both flex station micro:bits.
 
-Each micro:bit sits in a Breakout Board with a Flex Sensor. At the station, students press **A** to see the bend as a number and **B** to see a face: happy at 8% or less, asleep above 8% up to 15%, sad above 15%. **A+B** shows the station letter. Students read and change this same program in Lesson 11.
+Each micro:bit sits in a Breakout Board with a Flex Sensor. At the station, students press **A** to see the bend as a number and **B** to see a face: happy up to 8%, asleep between 8% and 15%, sad above 15%. A reading of exactly 8% or 15% can switch between two faces. **A+B** shows the station letter. Students read and change this same program in Lesson 11.
 
 The next steps explain each part of the program. The last steps download it to the micro:bit. You do not need to change any code.
 
@@ -44,7 +44,7 @@ input.onButtonPressed(Button.B, function () {
 
 * Every time, it sends the bend to the computer as "data from micro:bit", so students can graph it with ``|Show data Device|`` (Lesson 11 Student Procedure, steps 21 to 23).
 * If it is "A", it shows the Flex Sensor reading (the bend, in %) as a number.
-* If it is "B", it shows a face: happy when the bend is under 8% (8% or less), asleep when it is over 8% and under 15%, sad when it is over 15%.
+* If it is "B", it shows a face: happy when the bend is under 8%, asleep when it is over 8% and under 15%, sad when it is over 15%. At exactly 8% or 15%, the bend counts as both over and under, so two faces can take turns.
 
 Students change the 8 and 15 in Lesson 11.
 
@@ -93,9 +93,9 @@ Repeat the download for the second flex station micro:bit. Then put each micro:b
 
 ```template
 // Flex sensor station, used in Lesson 9 and read and changed in Lesson 11. OpenSciEd's program on the current OpenSciEd
-// extension (v1.0.2), with one addition: it sends the bend to the computer as "data from micro:bit" (Show data), as the
+// extension (v1.1.3), with one addition: it sends the bend to the computer as "data from micro:bit" (Show data), as the
 // Lesson 11 Student Procedure expects, with a short pause so the graph is not flooded. On start and A+B show the station name "F"; A shows the
-// bend (%) as a number; B shows a face: happy at 8% or less, asleep above 8% up to 15%, sad above 15%.
+// bend (%) as a number; B shows a face: happy up to 8%, asleep between 8% and 15%, sad above 15%. A reading of exactly 8% or 15% can switch between two faces.
 input.onButtonPressed(Button.A, function () {
     output = "A"
 })
@@ -133,5 +133,5 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

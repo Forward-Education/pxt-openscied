@@ -30,11 +30,11 @@ input.onButtonPressed(Button.AB, function () {
 
 ```blocks
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Clockwise, function () {
-    led.plotBarGraph(Math.abs(opensciedModules.dial1.position()) * 18, 360)
+    led.plotBarGraph(Math.abs(opensciedModules.dial1.angle()), 360)
 })
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Counterclockwise, function () {
     // Counts down as the stick turns back toward the start, and below 0 past it.
-    basic.showNumber(opensciedModules.dial1.position() * 18)
+    basic.showNumber(opensciedModules.dial1.angle())
 })
 ```
 
@@ -90,11 +90,11 @@ input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
 })
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Clockwise, function () {
-    led.plotBarGraph(Math.abs(opensciedModules.dial1.position()) * 18, 360)
+    led.plotBarGraph(Math.abs(opensciedModules.dial1.angle()), 360)
 })
 opensciedModules.dial1.onRotated(opensciedEnums.ClockwiseCounterclockwise.Counterclockwise, function () {
     // Counts down as the stick turns back toward the start, and below 0 past it.
-    basic.showNumber(opensciedModules.dial1.position() * 18)
+    basic.showNumber(opensciedModules.dial1.angle())
 })
 input.onButtonPressed(Button.AB, function () {
     basic.clearScreen()
@@ -109,5 +109,5 @@ basic.showString(station_name)
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

@@ -42,7 +42,7 @@ input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
 })
 basic.forever(function () {
-    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
     if (outputchoice == "A") {
         led.plotBarGraph(inputcurrent, 35)
     }
@@ -66,7 +66,7 @@ input.onButtonPressed(Button.B, function () {
     basic.clearScreen()
 })
 basic.forever(function () {
-    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
     if (outputchoice == "A") {
         led.plotBarGraph(inputcurrent, 35)
     } else if (outputchoice == "B") {
@@ -89,7 +89,7 @@ let outputchoice = "station"
 let inputcurrent = 0
 loops.everyInterval(1000, function () {
     if (outputchoice == "A" || outputchoice == "B") {
-        inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+        inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
         serial.writeValue("temp data from micro:bit", inputcurrent)
         serial.writeNumbers([inputcurrent])
         datalogger.log(datalogger.createCV("Temperature (C)", inputcurrent))
@@ -117,14 +117,14 @@ input.onButtonPressed(Button.AB, function () {
 basic.showNumber(station_number)
 loops.everyInterval(1000, function () {
     if (outputchoice == "A" || outputchoice == "B") {
-        inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+        inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
         serial.writeValue("temp data from micro:bit", inputcurrent)
         serial.writeNumbers([inputcurrent])
         datalogger.log(datalogger.createCV("Temperature (C)", inputcurrent))
     }
 })
 basic.forever(function () {
-    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
     if (outputchoice == "A") {
         led.plotBarGraph(inputcurrent, 35)
     } else if (outputchoice == "B") {
@@ -135,6 +135,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 ```

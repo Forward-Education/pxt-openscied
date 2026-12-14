@@ -6,7 +6,7 @@ This is OpenSciEd's sample program for the **rotary dial force sensor system** i
 
 It is a teacher reference. Groups design their own code in the force sensor design tutorial, which starts blank, so use this program to prepare and to support groups that get stuck, not as a handout. The setup deck's notes on slide 19 describe this program.
 
-It is OpenSciEd's program on the current OpenSciEd extension (v1.0.2), with one fix: OpenSciEd's test mode showed which way the dial turned, not how far, so every collision got the same face. Test mode now compares how far the dial turned with a boundary, as the accelerometer and slide samples do, and A+B goes home.
+It is OpenSciEd's program on the current OpenSciEd extension (v1.1.3), with one fix: OpenSciEd's test mode showed which way the dial turned, not how far, so every collision got the same face. Test mode now compares how far the dial turned with a boundary, as the accelerometer and slide samples do, and A+B goes home.
 
 ## On start and buttons
 
@@ -77,7 +77,7 @@ Set up the system as the Sensor System Card shows, then try a launch.
 
 ```template
 // Sample force sensor system: rotary dial (teacher reference for the Lesson 12 design task, setup deck slide 19).
-// OpenSciEd's sample program on the current OpenSciEd extension (v1.0.2), with one fix: test mode compares HOW FAR
+// OpenSciEd's sample program on the current OpenSciEd extension (v1.1.3), with one fix: test mode compares HOW FAR
 // the dial turned with a boundary (small or large collision), like the accelerometer and slide samples, instead of
 // which way it turned; and A+B goes home (house), as in the other two samples.
 // A = setup (shows the dial position in clicks), B = test (sad face past 3 clicks = large collision, otherwise happy),
@@ -112,5 +112,5 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

@@ -24,11 +24,11 @@ opensciedModules.lcd1.clearScreen()
 
 **A** reads the load cell and shows the mass on the LCD, rounded to a whole number of grams, with the word "Weight".
 
-In the OpenSciEd extension, the weight block gives kilograms, so the program multiplies by 1000 to get grams.
+The weight block gives grams, so the program uses it as it is.
 
 ```blocks
 input.onButtonPressed(Button.A, function () {
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Weight", 2)
 })
 ```
@@ -40,7 +40,7 @@ input.onButtonPressed(Button.A, function () {
 ```blocks
 let Force = 0
 input.onButtonPressed(Button.B, function () {
-    Force = opensciedModules.weight1.weight() * 1000 * 0.00981
+    Force = opensciedModules.weight1.weight() * 0.00981
     opensciedModules.lcd1.printLineNumber(opensciedModules.round(Force, 2), 1)
     opensciedModules.lcd1.printLineString("Force", 2)
 })
@@ -54,12 +54,12 @@ input.onButtonPressed(Button.B, function () {
 ```blocks
 input.onButtonPressed(Button.AB, function () {
     opensciedModules.weight1.tare()
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Tare", 2)
 })
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
     opensciedModules.weight1.calibrate(1000)
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Calibration", 2)
 })
 ```
@@ -96,31 +96,31 @@ It takes a moment for the load cell to register a change in mass or applied forc
 
 ```template
 // Digital load cell, used for the Lesson 10 demonstration and read in Lesson 11. OpenSciEd's program with four changes:
-// it uses the current version of the OpenSciEd extension (v1.0.2); B rounds the force to 2 decimals when it prints it (the
+// it uses the current version of the OpenSciEd extension (v1.1.3); B rounds the force to 2 decimals when it prints it (the
 // LCD block shows ">16 chars" for anything longer than 16 characters); calibration needs a press and hold of the logo
 // ("on logo long pressed"), so a quick tap cannot spoil the calibration; and it calibrates with a 1 kg (1000 g) mass
 // instead of 50 g, because 50 g is too small to calibrate this load cell accurately.
 // On start the LCD shows "Hello World" for 5 seconds. A = mass in grams, B = force in newtons, A+B = tare (zero),
 // hold the logo = calibrate with the 1 kg (1000 g) mass on the platform.
-// The weight block returns kilograms in the extension (up to v1.0.2), so x 1000 gives grams. Do not change what the block
-// returns without changing this program: Lesson 11 discusses the x 1000.
+// The weight block returns grams (from extension v1.1.0; it returned kilograms up to v1.0.2, and this program
+// multiplied by 1000). The Lesson 11 materials that discuss the x 1000 must change to match.
 input.onButtonPressed(Button.A, function () {
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Weight", 2)
 })
 input.onButtonPressed(Button.AB, function () {
     opensciedModules.weight1.tare()
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Tare", 2)
 })
 input.onButtonPressed(Button.B, function () {
-    Force = opensciedModules.weight1.weight() * 1000 * 0.00981
+    Force = opensciedModules.weight1.weight() * 0.00981
     opensciedModules.lcd1.printLineNumber(opensciedModules.round(Force, 2), 1)
     opensciedModules.lcd1.printLineString("Force", 2)
 })
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
     opensciedModules.weight1.calibrate(1000)
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Calibration", 2)
 })
 let Force = 0
@@ -132,5 +132,5 @@ opensciedModules.lcd1.clearScreen()
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

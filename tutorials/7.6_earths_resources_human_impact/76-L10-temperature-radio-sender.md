@@ -37,7 +37,7 @@ Every 5 seconds, while A or B is on, ``||basic:forever||`` reads the temperature
 let inputcurrenttemp = 0
 let outputchoice = ""
 basic.forever(function () {
-    inputcurrenttemp = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    inputcurrenttemp = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
     if (outputchoice == "A" || outputchoice == "B") {
         basic.showNumber(inputcurrenttemp)
         serial.writeValue("temp data from micro:bit", inputcurrenttemp)
@@ -89,7 +89,7 @@ let outputchoice = ""
 outputchoice = "station"
 basic.showIcon(IconNames.Yes)
 basic.forever(function () {
-    inputcurrenttemp = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    inputcurrenttemp = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
     if (outputchoice == "A" || outputchoice == "B") {
         basic.showNumber(inputcurrenttemp)
         serial.writeValue("temp data from micro:bit", inputcurrenttemp)
@@ -102,7 +102,7 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 radio=radio
 ```

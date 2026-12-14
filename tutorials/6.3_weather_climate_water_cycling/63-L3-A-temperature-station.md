@@ -30,11 +30,11 @@ basic.showLeds(`
 
 The ``readTemperatureF`` function is the part that reads the sensor. The rest of the program calls it whenever it needs a reading.
 
-It reads the probe in degrees Celsius, converts the reading to degrees Fahrenheit and rounds it to one decimal place. Without the rounding, the reading would have too many decimals to be useful on a scrolling display.
+It reads the probe in degrees Fahrenheit (the °F option on the temperature block) and rounds it to one decimal place. Without the rounding, the reading would have too many decimals to be useful on a scrolling display.
 
 ```blocks
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 ```
 
@@ -69,7 +69,7 @@ This is why the data log shows about one reading per second, which is what the T
 ```blocks
 let logging = false
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 loops.everyInterval(1000, function () {
     if (logging) {
@@ -87,7 +87,7 @@ This runs separately from the saving. However long the number takes to scroll, a
 ```blocks
 let logging = false
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 basic.forever(function () {
     if (logging) {
@@ -135,7 +135,7 @@ Repeat the download for every Station A micro:bit. You can disconnect the micro:
 // second (as the Teacher Edition describes) no matter how long the display takes to scroll.
 let logging = false
 function readTemperatureF () {
-    return opensciedModules.round(opensciedModules.temperature1.temperature() * 1.8 + 32, 1)
+    return opensciedModules.round(opensciedModules.temperature1.readTemperature(opensciedEnums.TemperatureUnit.Fahrenheit), 1)
 }
 input.onButtonPressed(Button.A, function () {
     basic.showIcon(IconNames.Yes)
@@ -169,6 +169,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 ```

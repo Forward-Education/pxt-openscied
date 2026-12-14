@@ -12,7 +12,7 @@ The next steps explain each part of the program. The last steps download it to t
 
 ``||basic:on start||`` runs once, when the micro:bit turns on.
 
-* The Solar Sensor is asked for a new light reading every 20 ms, so the short times the cart blocks the light are timed accurately.
+* ``||opensciedModules:set solar1 sampling to fast||`` asks the Solar Sensor for a new light reading every 20 ms, so the short times the cart blocks the light are timed accurately.
 * The LCD Screen starts and shows "press A or B".
 * ``station`` is set to "L", ``duration`` to 0 and ``outputchoice`` to "station", and the micro:bit shows the letter **L**.
 
@@ -20,7 +20,7 @@ The next steps explain each part of the program. The last steps download it to t
 let outputchoice = ""
 let duration = 0
 let station = ""
-opensciedModules.solar1.setStreaming(true, 20)
+opensciedModules.solar1.setSamplingRate(opensciedEnums.SamplingRate.Fast)
 opensciedModules.initializeLcd()
 opensciedModules.lcd1.printLineString("press A or B", 1)
 opensciedModules.lcd1.printLineString("              ", 2)
@@ -154,7 +154,7 @@ Repeat the download for all 9 station micro:bits. Then build the light sensor pl
 
 ```template
 // Light gate timer for the Lesson 7 Box Slide Investigation (9 stations). OpenSciEd's program with two changes: the light
-// sensor and rounding blocks come from the current OpenSciEd extension (v1.0.2) instead of the separate all-fwd-blocks
+// sensor and rounding blocks come from the current OpenSciEd extension (v1.1.3) instead of the separate all-fwd-blocks
 // extension, and on start asks the Solar Sensor for a new reading every 20 ms, so the short times the cart blocks the
 // light (about 0.12 to 0.17 s when the speed is doubled) are timed accurately. To be tested on hardware.
 // B = get the timer ready (heart). The timer starts when the light drops below 60% of the light level at B and stops when
@@ -197,8 +197,8 @@ let starttime = 0
 let initiallightvalue = 0
 let duration = 0
 let station = ""
-// Forward change: ask the Solar Sensor for a new light reading every 20 ms.
-opensciedModules.solar1.setStreaming(true, 20)
+// Forward change: set solar1 sampling to fast (a new light reading every 20 ms).
+opensciedModules.solar1.setSamplingRate(opensciedEnums.SamplingRate.Fast)
 opensciedModules.initializeLcd()
 opensciedModules.lcd1.printLineString("press A or B", 1)
 opensciedModules.lcd1.printLineString("              ", 2)
@@ -231,5 +231,5 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```

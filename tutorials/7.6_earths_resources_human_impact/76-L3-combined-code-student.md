@@ -37,14 +37,14 @@ input.onButtonPressed(Button.AB, function () {
 basic.showNumber(station_number)
 loops.everyInterval(1000, function () {
     if (outputchoice == "A" || outputchoice == "B") {
-        inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+        inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
         serial.writeValue("temp data from micro:bit", inputcurrent)
         serial.writeNumbers([inputcurrent])
         datalogger.log(datalogger.createCV("Temperature (C)", inputcurrent))
     }
 })
 basic.forever(function () {
-    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    inputcurrent = opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
     if (outputchoice == "A") {
         led.plotBarGraph(inputcurrent, 35)
     } else if (outputchoice == "B") {
@@ -59,8 +59,7 @@ let station_number = 2
 let outputchoice = "station"
 let inputcurrent = 0
 function calcAbsHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 input.onButtonPressed(Button.A, function () {
     outputchoice = "A"
@@ -152,11 +151,10 @@ let inputcurrenttemp = 0
 let abshumidityrounded = 0
 let inputcurrentsoil = 0
 function calcAbsHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 function readTemperature () {
-    return opensciedModules.round(opensciedModules.bmeTemperature.temperature(), 1)
+    return opensciedModules.round(opensciedModules.bmeTemperature.readTemperature(opensciedEnums.TemperatureUnit.Celsius), 1)
 }
 function readSoil () {
     return Math.round(opensciedModules.moisture1.moistureLevel())
@@ -213,6 +211,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 ```

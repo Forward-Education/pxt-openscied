@@ -24,14 +24,13 @@ basic.showString("H")
 
 The ``readAbsoluteHumidity`` function is the part that reads the sensor. The rest of the program calls it whenever it needs a reading.
 
-It reads the temperature and the relative humidity from the sensor, calculates the absolute humidity in grams of water per cubic meter of air, and rounds it to two decimal places.
+It reads the absolute humidity in grams of water per cubic meter of air from the sensor (the extension calculates it from the temperature and the relative humidity), and rounds it to two decimal places.
 
 Absolute humidity is used on purpose. In Lesson 6 students use this same sensor in a system that is being heated, and absolute humidity gives better data there, because relative humidity changes with temperature even when the amount of water in the air stays the same. Students read about the two measures later in the unit.
 
 ```blocks
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 ```
 
@@ -66,8 +65,7 @@ This is why the data log shows about one reading per second, which is what the T
 ```blocks
 let logging = false
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 loops.everyInterval(1000, function () {
     if (logging) {
@@ -85,8 +83,7 @@ This runs separately from the saving. However long the number takes to scroll, a
 ```blocks
 let logging = false
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 basic.forever(function () {
     if (logging) {
@@ -134,8 +131,7 @@ Repeat the download for every Station B micro:bit. You can disconnect the micro:
 // A+B = stop. Logging runs on its own 1-second timer, separate from the scrolling display.
 let logging = false
 function readAbsoluteHumidity () {
-    let tempC = opensciedModules.bmeTemperature.temperature()
-    return opensciedModules.round(13.247 * (opensciedModules.bmeHumidity.humidity() / (273.15 + tempC)) * 2.7183 ** (17.67 * tempC / (243.5 + tempC)), 2)
+    return opensciedModules.round(opensciedModules.bmeHumidity.absoluteHumidity(), 2)
 }
 input.onButtonPressed(Button.A, function () {
     basic.showIcon(IconNames.Yes)
@@ -163,6 +159,6 @@ basic.forever(function () {
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 datalogger=datalogger
 ```

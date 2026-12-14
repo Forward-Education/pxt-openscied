@@ -28,22 +28,22 @@ opensciedModules.lcd1.clearScreen()
 ```blocks
 let Force = 0
 input.onButtonPressed(Button.A, function () {
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Weight", 2)
 })
 input.onButtonPressed(Button.B, function () {
-    Force = opensciedModules.weight1.weight() * 1000 * 0.00981
+    Force = opensciedModules.weight1.weight() * 0.00981
     opensciedModules.lcd1.printLineNumber(opensciedModules.round(Force, 2), 1)
     opensciedModules.lcd1.printLineString("Force", 2)
 })
 input.onButtonPressed(Button.AB, function () {
     opensciedModules.weight1.tare()
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Tare", 2)
 })
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
     opensciedModules.weight1.calibrate(1000)
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Calibration", 2)
 })
 ```
@@ -52,12 +52,12 @@ input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
 
 Look at the block under ``||input:on button B pressed||``.
 
-* What might "set Force to weight1 g x 1000 x 0.00981" mean?
+* What might "set Force to weight1 g x 0.00981" mean?
 
 ```blocks
 let Force = 0
 input.onButtonPressed(Button.B, function () {
-    Force = opensciedModules.weight1.weight() * 1000 * 0.00981
+    Force = opensciedModules.weight1.weight() * 0.00981
     opensciedModules.lcd1.printLineNumber(opensciedModules.round(Force, 2), 1)
     opensciedModules.lcd1.printLineString("Force", 2)
 })
@@ -73,34 +73,34 @@ Look at the blocks under ``||input:on logo long pressed||`` and ``||input:on but
 ```blocks
 input.onButtonPressed(Button.AB, function () {
     opensciedModules.weight1.tare()
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Tare", 2)
 })
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
     opensciedModules.weight1.calibrate(1000)
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Calibration", 2)
 })
 ```
 
 ```template
 input.onButtonPressed(Button.A, function () {
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Weight", 2)
 })
 input.onButtonPressed(Button.AB, function () {
     opensciedModules.weight1.tare()
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Tare", 2)
 })
 input.onButtonPressed(Button.B, function () {
-    Force = opensciedModules.weight1.weight() * 1000 * 0.00981
+    Force = opensciedModules.weight1.weight() * 0.00981
     opensciedModules.lcd1.printLineNumber(opensciedModules.round(Force, 2), 1)
     opensciedModules.lcd1.printLineString("Force", 2)
 })
 input.onLogoEvent(TouchButtonEvent.LongPressed, function () {
     opensciedModules.weight1.calibrate(1000)
-    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight() * 1000), 1)
+    opensciedModules.lcd1.printLineNumber(Math.round(opensciedModules.weight1.weight()), 1)
     opensciedModules.lcd1.printLineString("Calibration", 2)
 })
 let Force = 0
@@ -112,5 +112,5 @@ opensciedModules.lcd1.clearScreen()
 ```
 
 ```package
-openscied=github:Forward-Education/pxt-openscied#v1.0.2
+openscied=github:Forward-Education/pxt-openscied#v1.1.3
 ```
